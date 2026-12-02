@@ -41,6 +41,7 @@ fonts = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="
 doc = (head_meta + fonts + '<style>' + base_css + '</style>\n<style>/* ===== page: home ===== */' + home_css + '</style>\n<style>\n' + v2css + '\n</style>\n</head>\n<body>\n'
        + core('icons.svg') + '\n' + home + '\n' + '\n'.join(out_pages) + '\n<script>\n' + core('v2.js') + '\n</script>\n</body>\n</html>\n')
 open(OUT, 'w', encoding='utf-8').write(doc)
+open(os.path.join(os.path.dirname(B), 'index.html'), 'w', encoding='utf-8').write(doc)
 
 # link validation
 ids = set(re.findall(r'\sid="([^"]+)"', doc))

@@ -1,0 +1,205 @@
+/* ===== Policies family (policies, dpn, privacy, quality, conduct, abc, csr, login) ===== */
+
+/* sub-bar link (not a scroll-spy list, so the TOC keeps the spy) */
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-sublinks{display:flex;gap:4px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-sublinks a{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:var(--x-text);padding:7px 14px;border-radius:30px;border:1px solid var(--x-line);background:#fff;white-space:nowrap;transition:all .25s;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-sublinks a svg{width:13px;height:13px;transform:rotate(180deg);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-sublinks a:hover{color:#fff;background:var(--x-deep);border-color:var(--x-deep);}
+
+/* ---------- compact hero ---------- */
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-hero{padding:76px 0 72px;border-bottom:1px solid var(--x-line);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-hero .x-mesh{height:48%;opacity:.4;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:72px;align-items:center;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-hero .x-eye{margin-bottom:18px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-title{font-weight:300;font-size:clamp(36px,4.3vw,58px);line-height:1.05;letter-spacing:-.025em;max-width:820px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-title em{font-style:normal;color:var(--x-blue);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-hero .x-lede{max-width:660px;margin-top:24px;font-size:17.5px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-status{display:inline-flex;align-items:center;gap:10px;margin-top:28px;padding:9px 16px;border-radius:40px;background:#fff8ef;border:1px solid #f3dcc0;
+  font-size:13px;color:#8a5a1f;line-height:1.4;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-status i{width:7px;height:7px;flex-shrink:0;border-radius:50%;background:var(--x-accent);box-shadow:0 0 0 4px rgba(232,135,30,.16);}
+
+/* small image panel */
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-panel{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/3.6;box-shadow:var(--x-shadow-lg);isolation:isolate;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-panel img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 1.6s var(--x-ease);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-panel.in img{transform:scale(1);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-panel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,32,57,0) 40%,rgba(5,32,57,.55));z-index:0;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-panel-tag{position:absolute;left:16px;right:16px;bottom:16px;z-index:1;display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;
+  background:rgba(255,255,255,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.9);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-panel-tag .x-ico{width:38px;height:38px;border-radius:10px;margin:0;flex-shrink:0;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-panel-tag .x-ico svg{width:18px;height:18px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-panel-tag b{font-size:14.5px;font-weight:500;line-height:1.3;color:var(--x-ink);}
+
+/* ---------- document ---------- */
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-docsec{padding:88px 0 110px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-docsec .x-doc{gap:72px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose{max-width:760px;min-width:0;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose > h2:first-child,:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose > .pp-first{margin-top:0;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose h2{padding-top:34px;border-top:1px solid var(--x-line);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose > h2:first-child,:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-first{padding-top:0;border-top:0;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose ul li{padding-top:5px;padding-bottom:5px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose li b{color:var(--x-ink);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose a{transition:border-color .25s,color .25s;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose a:hover{border-bottom-color:var(--x-blue);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-toc-n{color:var(--x-mute);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .x-toc{max-height:calc(100vh - 190px);overflow:auto;padding-right:6px;}
+
+/* callouts */
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-box{position:relative;padding:26px 30px 26px 30px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-box h4{font-family:var(--x-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--x-blue);font-weight:500;margin-bottom:10px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-box p{font-size:16.5px;line-height:1.75;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-box p + p{margin-top:8px;}
+
+/* tables */
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-tbl{overflow-x:auto;border:1px solid var(--x-line);border-radius:var(--x-r-sm);background:#fff;-webkit-overflow-scrolling:touch;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl table{border-collapse:collapse;min-width:520px;font-size:14.5px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl th{background:var(--x-paper);padding:14px 18px;border-bottom:1px solid var(--x-line);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl td{padding:15px 18px;line-height:1.6;color:var(--x-text);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl tr:last-child td{border-bottom:0;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl td:first-child{color:var(--x-ink);font-weight:500;}
+
+/* structured: eyebrow inside prose */
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-eye{display:block;font-family:var(--x-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--x-blue);font-weight:500;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-eye + h2{margin-top:12px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-eye-gap{margin-top:72px;padding-top:40px;border-top:1px solid var(--x-line);}
+
+/* "what it covers" cards */
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-covers{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-cover{background:#fff;border:1px solid var(--x-line);border-radius:var(--x-r-sm);padding:22px 22px 24px;transition:border-color .3s,box-shadow .4s var(--x-ease),transform .4s var(--x-ease);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-cover:hover{border-color:transparent;box-shadow:var(--x-shadow);transform:translateY(-3px);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-cover-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-cover-top i{font-style:normal;font-family:var(--x-mono);font-size:12px;color:var(--x-blue);letter-spacing:.08em;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-cover-top svg{width:18px;height:18px;color:var(--x-mute);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-cover p{font-size:15.5px;line-height:1.65;color:var(--x-ink);}
+
+/* "already on the record" */
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-record{margin-top:28px;border-radius:var(--x-r);background:var(--x-hero);padding:30px 34px;position:relative;overflow:hidden;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-record::after{content:"";position:absolute;right:-120px;top:-120px;width:300px;height:300px;background:radial-gradient(closest-side,rgba(74,163,224,.35),transparent);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-record span{display:block;font-family:var(--x-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8cc6f0;margin-bottom:10px;position:relative;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-record p{color:#fff;font-size:19px;line-height:1.55;font-weight:300;position:relative;}
+
+/* csr initiatives */
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-fig{margin:30px 0 0;border-radius:var(--x-r);overflow:hidden;aspect-ratio:21/9;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-fig img{width:100%;height:100%;object-fit:cover;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-inits{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-init{position:relative;background:#fff;border:1px solid var(--x-line);border-radius:var(--x-r);padding:28px;transition:box-shadow .4s var(--x-ease),transform .4s var(--x-ease),border-color .3s;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-init:hover{transform:translateY(-3px);box-shadow:var(--x-shadow);border-color:transparent;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-init .x-ico{margin-bottom:20px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-init .pp-no{position:absolute;top:28px;right:28px;font-family:var(--x-mono);font-size:12px;color:var(--x-mute);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-init h3{margin:0 0 8px;font-size:18px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-init p{font-size:15.5px;line-height:1.65;}
+
+/* ---------- related policies + contact ---------- */
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-related{padding:96px 0;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel-head{margin-bottom:36px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel-head .x-eye{margin-bottom:14px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel{display:flex;flex-direction:column;background:#fff;border:1px solid var(--x-line);border-radius:var(--x-r);padding:24px 22px 22px;min-height:200px;
+  transition:transform .45s var(--x-ease),box-shadow .45s var(--x-ease),border-color .3s;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel:hover{transform:translateY(-4px);box-shadow:var(--x-shadow-lg);border-color:transparent;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel .x-ico{width:40px;height:40px;border-radius:11px;margin-bottom:20px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel .x-ico svg{width:19px;height:19px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel:hover .x-ico{background:var(--x-deep);color:#fff;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel h3{font-size:16px;font-weight:500;line-height:1.35;margin-bottom:18px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel .x-link{margin-top:auto;font-size:13px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel:hover .x-link svg{transform:translateX(4px);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-contact{margin-top:28px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:20px 26px;border-radius:var(--x-r);background:#fff;border:1px solid var(--x-line);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-contact-l{display:inline-flex;align-items:center;gap:12px;font-size:15px;font-weight:500;color:var(--x-ink);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-contact-l svg{width:18px;height:18px;color:var(--x-blue);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-contact-r{display:flex;gap:10px;flex-wrap:wrap;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-contact-r a{font-size:14px;color:var(--x-blue);padding:8px 14px;border-radius:30px;background:var(--x-ice);transition:all .25s;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-contact-r a:hover{background:var(--x-deep);color:#fff;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-cta p{max-width:700px;}
+
+/* ---------- hub ---------- */
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .x-h2.up{text-transform:uppercase;letter-spacing:.005em;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-hub-hero{padding:96px 0 96px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-hub-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-pol{display:flex;flex-direction:column;background:#fff;border:1px solid var(--x-line);border-radius:var(--x-r);padding:32px 30px 28px;position:relative;overflow:hidden;
+  transition:transform .45s var(--x-ease),box-shadow .45s var(--x-ease),border-color .3s;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-pol::before{content:"";position:absolute;left:0;top:0;right:0;height:3px;background:linear-gradient(90deg,var(--x-blue),var(--x-sky));transform:scaleX(0);transform-origin:left;transition:transform .6s var(--x-ease);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-pol:hover{transform:translateY(-5px);box-shadow:var(--x-shadow-lg);border-color:transparent;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-pol:hover::before{transform:scaleX(1);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-pol-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:26px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-pol-top .x-ico{margin:0;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-pol:hover .x-ico{background:var(--x-deep);color:#fff;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-pol h3{font-size:20px;font-weight:500;line-height:1.3;margin-bottom:12px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-pol p{font-size:15px;line-height:1.65;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-go{margin-top:auto;padding-top:24px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--x-blue);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-go .pp-arr{display:inline-block;transition:transform .3s var(--x-ease);}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-pol:hover .pp-arr{transform:translateX(5px);}
+
+/* ---------- login ---------- */
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-hero{padding:72px 0 88px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:stretch;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-left{display:flex;flex-direction:column;justify-content:center;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-left .x-pill{align-self:flex-start;margin-bottom:24px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-left .x-lede{max-width:560px;margin-top:20px;font-size:17px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-card{margin-top:34px;background:#fff;border:1px solid var(--x-line);border-radius:22px;padding:32px;box-shadow:var(--x-shadow);max-width:560px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-card-head{display:flex;align-items:center;gap:14px;margin-bottom:14px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-card-head .x-ico{margin:0;width:42px;height:42px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-card h3{font-size:24px;font-weight:400;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-card > p{font-size:15px;line-height:1.65;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-btns{display:flex;flex-direction:column;gap:10px;margin-top:24px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-btns .x-btn{justify-content:center;padding-top:16px;padding-bottom:16px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-fine{display:flex;align-items:center;gap:10px;margin-top:20px;padding-top:18px;border-top:1px solid var(--x-line);font-size:13px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-fine svg{width:15px;height:15px;color:var(--x-blue);flex-shrink:0;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel{position:relative;border-radius:26px;overflow:hidden;min-height:620px;box-shadow:var(--x-shadow-lg);isolation:isolate;display:flex;align-items:flex-end;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,32,57,.25) 0%,rgba(5,32,57,.72) 45%,rgba(5,32,57,.94));}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel-in{padding:40px 38px 36px;width:100%;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel .x-eye{color:#8cc6f0;margin-bottom:14px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel h3{color:#fff;font-size:27px;font-weight:300;line-height:1.25;letter-spacing:-.015em;max-width:420px;margin-bottom:22px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-rows li{display:flex;gap:14px;padding:11px 0;border-top:1px solid rgba(255,255,255,.12);font-size:15px;line-height:1.5;color:#d3e1ec;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-rows li i{font-style:normal;color:#8cc6f0;flex-shrink:0;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-access{padding:100px 0;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-access-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-access .x-h2{margin-bottom:20px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-contacts{display:flex;flex-direction:column;gap:12px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-contact{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--x-line);border-radius:16px;padding:16px 20px;font-size:15px;color:var(--x-ink);
+  transition:transform .4s var(--x-ease),box-shadow .4s var(--x-ease),border-color .3s;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-contact > span:nth-child(2){flex:1;min-width:0;overflow-wrap:anywhere;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-contact .x-ico{margin:0;width:40px;height:40px;flex-shrink:0;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-contact .x-ico svg{width:18px;height:18px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-contact .pl-go{width:16px;height:16px;color:var(--x-mute);flex-shrink:0;transition:transform .3s var(--x-ease),color .3s;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-contact:hover{transform:translateY(-2px);box-shadow:var(--x-shadow);border-color:transparent;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-contact:hover .x-ico{background:var(--x-deep);color:#fff;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-contact:hover .pl-go{transform:translateX(4px);color:var(--x-blue);}
+
+/* ---------- responsive ---------- */
+@media(max-width:1100px){
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-hero-grid{grid-template-columns:1fr;gap:40px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-panel{aspect-ratio:21/9;max-width:none;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel-grid{grid-template-columns:repeat(3,1fr);}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-hub-grid{grid-template-columns:1fr 1fr;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .x-toc{max-height:none;overflow:visible;padding:22px 24px;border:1px solid var(--x-line);border-radius:var(--x-r);background:var(--x-paper);}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-grid,:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-access-grid{grid-template-columns:1fr;gap:40px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel{min-height:520px;}
+}
+@media(max-width:900px){
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-sublinks a{padding:6px 12px;}
+}
+@media(max-width:640px){
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-hero{padding:52px 0 52px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-hub-hero{padding:56px 0 64px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-panel{aspect-ratio:4/3;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-docsec{padding:56px 0 76px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose{font-size:16.5px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose p{font-size:16.5px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose h2{font-size:25px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-covers,:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-inits,:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-hub-grid{grid-template-columns:1fr;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel-grid{grid-template-columns:1fr 1fr;gap:10px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel{min-height:0;padding:20px 18px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel h3{font-size:15px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-related{padding:72px 0;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-contact{padding:18px 20px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-box{padding:22px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-record{padding:26px 24px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-fig{aspect-ratio:16/10;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-hero{padding:48px 0 64px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-card{padding:24px 20px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-btns .x-btn{white-space:normal;text-align:center;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel{min-height:0;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel-in{padding:180px 22px 24px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel h3{font-size:23px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-access{padding:72px 0;}
+}
