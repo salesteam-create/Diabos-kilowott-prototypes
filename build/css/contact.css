@@ -1,6 +1,5 @@
 /* ===== Contact (PDF layout, v2 system) ===== */
 .pg-contact .ct-hero{padding:110px 0 100px;}
-.pg-contact .ct-hero .x-display{font-size:clamp(52px,7vw,104px);}
 .pg-contact .ct-lede{max-width:780px!important;font-size:19px!important;}
 .pg-contact .ct-lede a,.pg-contact .ct-intro a,.pg-contact .ct-big a,.pg-contact .x-consent a{color:var(--x-navy);font-weight:500;border-bottom:1px solid rgba(27,111,184,.35);transition:color .2s,border-color .2s;}
 .pg-contact .ct-lede a:hover,.pg-contact .ct-intro a:hover{color:var(--x-blue);border-color:var(--x-blue);}
@@ -15,15 +14,6 @@
 .pg-contact .ct-form{background:var(--x-paper);border:1px solid var(--x-line);border-radius:22px;padding:36px;}
 .pg-contact .ct-visual{position:relative;min-height:520px;}
 .pg-contact .ct-visual .x-img{position:absolute;inset:0;}
-.pg-contact .ct-radar{position:absolute;left:50%;top:38%;width:0;height:0;pointer-events:none;}
-.pg-contact .ct-radar i{position:absolute;left:-90px;top:-90px;width:180px;height:180px;border-radius:50%;border:1px solid rgba(255,255,255,.6);animation:ctPing 4.5s var(--x-ease) infinite;}
-.pg-contact .ct-radar i:nth-child(2){animation-delay:1.5s;} .pg-contact .ct-radar i:nth-child(3){animation-delay:3s;}
-@keyframes ctPing{0%{transform:scale(.2);opacity:.9;}100%{transform:scale(1.8);opacity:0;}}
-.pg-contact .ct-lanes{align-self:end;}
-.pg-contact .ct-lanes svg{width:100%;height:auto;display:block;}
-.pg-contact .ct-lanes path{stroke-dashoffset:400;animation:ctLane 14s linear infinite;}
-@keyframes ctLane{to{stroke-dashoffset:0;}}
-.pg-contact .ct-lanes div{display:flex;justify-content:space-between;font-family:var(--x-mono);font-size:11px;letter-spacing:.01em;text-transform:none;color:var(--x-mute);margin-top:8px;}
 .pg-contact .ct-office{background:#fff;border:1px solid var(--x-line);border-radius:20px;overflow:hidden;transition:transform .5s var(--x-ease),box-shadow .5s var(--x-ease);}
 .pg-contact .ct-office:hover{transform:translateY(-6px);box-shadow:var(--x-shadow-lg);}
 .pg-contact .ct-oimg{aspect-ratio:16/9;position:relative;overflow:hidden;}
@@ -47,3 +37,24 @@
 .pg-contact .ct-q .x-ico svg{width:19px;height:19px;}
 .pg-contact .ct-q small{letter-spacing:.01em!important;text-transform:none!important;font-size:12px;}
 .pg-contact .ct-note .ct-big{color:var(--x-text)!important;}
+
+/* ===== round 3 ===== */
+/* quick chips: icon centred on the two text lines, no lift */
+.v2.pg-contact .ct-q{display:inline-flex;align-items:center;gap:14px;padding:10px 24px 10px 10px;background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none;line-height:1.35;}
+.v2.pg-contact .ct-q:hover{transform:none;box-shadow:none;border-color:#c9d1da;}
+.v2.pg-contact .ct-q .x-ico{width:42px;height:42px;align-self:center;}
+.v2.pg-contact .ct-q .x-ico svg{width:18px;height:18px;display:block;}
+.v2.pg-contact .ct-q > span:last-child{display:flex;flex-direction:column;justify-content:center;gap:1px;}
+.v2.pg-contact .ct-q small{font-family:var(--x-sans);font-size:12.5px;line-height:1.3;color:var(--x-mute);}
+/* stations: small, calm globe */
+.v2.pg-contact #contact-stations .x-head.split{align-items:center;}
+.v2.pg-contact .ct-globe{justify-self:end;width:100%;max-width:230px;}
+.v2.pg-contact .ct-globe .x-globe{max-width:230px;margin:0;opacity:.8;}
+.v2.pg-contact .ct-office:hover{transform:none;box-shadow:none;border-color:#c9d1da;}
+.v2.pg-contact .ct-office:hover .ct-oimg img{transform:none;}
+.v2.pg-contact .ct-obody li svg{color:var(--x-ink);opacity:.7;}
+/* closing note: full contrast over a quieter wave */
+.v2.pg-contact .ct-note .x-vid{opacity:.4;}
+.v2.pg-contact .ct-note .ct-big{color:var(--x-ink)!important;font-weight:400;margin:0 auto;}
+.v2.pg-contact .ct-note .ct-big a{color:var(--x-ink)!important;border-bottom:1px solid rgba(11,27,48,.3);}
+@media(max-width:900px){ .v2.pg-contact .ct-globe{justify-self:start;max-width:160px;} .v2.pg-contact .ct-globe .x-globe{max-width:160px;} }
