@@ -211,3 +211,35 @@
   :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel h3{font-size:23px;}
   :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-access{padding:72px 0;}
 }
+
+/* ===== round 3: calm documents, one hero anatomy ===== */
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .x-display.pp-title{font-size:clamp(36px,4.5vw,62px);font-weight:400;letter-spacing:-.012em;line-height:1.04;max-width:820px;}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-title em{color:inherit;}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-status{background:var(--x-pillbg);border:0;color:var(--x-ink);}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-status i{background:var(--x-ink);box-shadow:none;opacity:.6;}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-panel{box-shadow:none;border-radius:var(--x-r);}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-panel img,.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-panel.in img{transform:none;transition:none;}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-panel::after{display:none;}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-box h4,.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-eye,.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-record span{font-family:var(--x-sans);font-size:14px;letter-spacing:0;color:var(--x-ink);font-weight:500;}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-cover:hover,.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-init:hover,.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel:hover,.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-pol:hover,.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-contact:hover{transform:none;box-shadow:none;border-color:#c9d1da;}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-cover-top i{font-family:var(--x-sans);font-size:13px;color:var(--x-mute);letter-spacing:0;}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-record{background:var(--x-paper);border:1px solid var(--x-line);}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-record::after{display:none;}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-record p{color:var(--x-ink);}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel:hover .x-ico,.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-pol:hover .x-ico,.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-contact:hover .x-ico{background:none;color:var(--x-ink);}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-pol::before{display:none;}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-go,.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-contact-l svg{color:var(--x-ink);}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-contact-r a{background:var(--x-pillbg);color:var(--x-ink);}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-contact-r a:hover{background:#e2e6ea;color:var(--x-ink);}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-sublinks a:hover{color:var(--x-ink);background:#fff;border-color:var(--x-ink);}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl td::before{font-family:var(--x-sans);font-size:12px;}
+/* login */
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-card{box-shadow:none;}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-fine svg{color:var(--x-ink);opacity:.6;}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel{box-shadow:none;border-radius:var(--x-r);}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel .x-eye{color:#fff;}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-rows li i{color:#fff;opacity:.6;}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-contact:hover .pl-go{color:var(--x-ink);}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel .x-eye{background:rgba(255,255,255,.16);color:#fff;}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) :is(.pl-contact,.pl-card-head) .x-ico{align-items:center!important;justify-content:center!important;}
+.v2:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) :is(.pl-contact,.pl-card-head) .x-ico svg{width:20px;height:20px;}
