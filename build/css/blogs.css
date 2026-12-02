@@ -287,3 +287,4 @@
 .v2:is(.pg-blogs,.pg-blog-hidden-leak,.pg-blog-evaluate,.pg-blog-90-days) .bl-ph-bar{height:4px;border-radius:0;}
 .v2:is(.pg-blogs,.pg-blog-hidden-leak,.pg-blog-evaluate,.pg-blog-90-days) .bl-ph-bar i{border-radius:0;background:var(--x-ink);}
 .v2:is(.pg-blogs,.pg-blog-hidden-leak,.pg-blog-evaluate,.pg-blog-90-days) .x-prose ol.bl-models li::before{display:none;}
+@media(max-width:640px){ .v2:is(.pg-blogs,.pg-blog-hidden-leak,.pg-blog-evaluate,.pg-blog-90-days) .x-display.bl-title{font-size:32px;} .v2:is(.pg-blogs,.pg-blog-hidden-leak,.pg-blog-evaluate,.pg-blog-90-days) .bl-ahero{padding:64px 0 150px;} }

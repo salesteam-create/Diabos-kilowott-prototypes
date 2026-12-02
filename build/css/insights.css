@@ -351,3 +351,4 @@
 .v2:is(.pg-insights,.pg-industry) .ind-names li{padding:9px 0;}
 @media(max-width:1100px){ .v2:is(.pg-insights,.pg-industry) .ind-wall{grid-template-columns:1fr 1fr;} }
 @media(max-width:640px){ .v2:is(.pg-insights,.pg-industry) .ind-wall{grid-template-columns:1fr;} }
+.v2:is(.pg-insights,.pg-industry) .cf-kpi span{letter-spacing:0;}

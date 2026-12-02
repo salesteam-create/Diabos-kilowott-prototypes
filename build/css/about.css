@@ -17,10 +17,10 @@
 .pg-about .ab-dark p{color:#a9bccd;}
 .pg-about .ab-venn{position:relative;height:230px;margin:0 40px 40px;}
 .pg-about .ab-venn span{position:absolute;width:150px;height:150px;border-radius:50%;border:1px solid rgba(140,198,240,.5);background:rgba(74,163,224,.08);
-  display:grid;place-items:center;font-family:var(--x-mono);font-size:10.5px;letter-spacing:.01em;text-transform:none;color:#cfe6f7;animation:xFloat 7s ease-in-out infinite;}
+  display:grid;place-items:center;font-family:var(--x-mono);font-size:10.5px;letter-spacing:.01em;text-transform:none;color:#cfe6f7;}
 .pg-about .ab-venn span:nth-child(1){left:calc(50% - 130px);top:0;}
-.pg-about .ab-venn span:nth-child(2){left:calc(50% - 20px);top:0;animation-delay:-2s;}
-.pg-about .ab-venn span:nth-child(3){left:calc(50% - 75px);top:80px;animation-delay:-4s;}
+.pg-about .ab-venn span:nth-child(2){left:calc(50% - 20px);top:0;}
+.pg-about .ab-venn span:nth-child(3){left:calc(50% - 75px);top:80px;}
 .pg-about .ab-copy p{font-size:16.5px;line-height:1.75;}
 .pg-about .ab-copy{margin-top:26px;}
 .pg-about .ab-copy p + p{margin-top:16px;}
