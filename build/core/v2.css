@@ -516,3 +516,4 @@
 @keyframes xIn{from{opacity:0;transform:translateY(12px);}to{opacity:1;transform:none;}}
 .v2 [id]{scroll-margin-top:136px;}
 .v2 [hidden]{display:none!important;}
+.v2 main{overflow-x:clip;}
