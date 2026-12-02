@@ -66,8 +66,8 @@
 .pg-cms .cm-bars .x-bar:last-child{margin-bottom:0;}
 .pg-cms .cm-bars .x-bar div span{font-family:var(--x-sans);font-size:13px;}
 .pg-cms .cm-bars .x-track{height:6px;border-radius:0;background:#eceef1;}
-.pg-cms .cm-bars .x-track i{background:var(--x-ink);border-radius:0;}
-.pg-cms .cm-bars .x-bar:first-child .x-track i{background:var(--x-sky);}
+.v2.pg-cms .cm-bars .x-track i{background:var(--x-ink);border-radius:0;}
+.v2.pg-cms .cm-bars .x-bar:first-child .x-track i{background:var(--x-sky);}
 
 /* certificate cards */
 .pg-cms .cm-cert h3{font-size:18px;}

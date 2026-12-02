@@ -100,7 +100,7 @@
 :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-sys{border-top:1px solid var(--x-line);}
 :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-sys-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;}
 :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-sys .x-globe{max-width:520px;}
-:is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-syslist{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:1.5fr 1fr 1fr;border-top:1px solid var(--x-line-2);}
+:is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-syslist{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:2fr 1fr 1fr;border-top:1px solid var(--x-line-2);}
 :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-syslist li{padding:20px 16px 20px 0;border-bottom:1px solid var(--x-line-2);font-size:16px;color:var(--x-ink);line-height:1.4;}
 :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-syslist li:not(:nth-child(3n+1)){padding-left:18px;border-left:1px solid var(--x-line-2);}
 
@@ -178,6 +178,8 @@
   :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-cad b{font-size:19px;}
   :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-syslist{grid-template-columns:repeat(2,1fr);}
   :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-syslist li:not(:nth-child(3n+1)){padding-left:0;border-left:0;}
-  :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-syslist li:nth-child(even){padding-left:16px;border-left:1px solid var(--x-line-2);}
+  :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-syslist li:first-child{grid-column:1/-1;}
+  :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-syslist li:nth-child(odd):not(:first-child){padding-left:16px;border-left:1px solid var(--x-line-2);}
+  :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-sys .x-globe{order:2;max-width:300px;}
   :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-spec .x-table th,:is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-spec .x-table td{padding:14px 14px;}
 }

@@ -58,3 +58,4 @@
 .v2.pg-contact .ct-note .ct-big{color:var(--x-ink)!important;font-weight:400;margin:0 auto;}
 .v2.pg-contact .ct-note .ct-big a{color:var(--x-ink)!important;border-bottom:1px solid rgba(11,27,48,.3);}
 @media(max-width:900px){ .v2.pg-contact .ct-globe{justify-self:start;max-width:160px;} .v2.pg-contact .ct-globe .x-globe{max-width:160px;} }
+.v2.pg-contact .ct-globe video{filter:brightness(1.02);}
