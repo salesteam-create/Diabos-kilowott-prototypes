@@ -37,7 +37,7 @@
 .pg-cms .cm-vs{display:grid;grid-template-columns:1fr 64px 1fr;gap:0;align-items:stretch;}
 .pg-cms .cm-arrow{display:grid;place-items:center;}
 .pg-cms .cm-arrow svg{width:44px;height:44px;padding:12px;border-radius:50%;background:#fff;border:1px solid var(--x-line);color:var(--x-blue);box-shadow:var(--x-shadow);}
-.pg-cms .cm-tag{display:inline-block;font-family:var(--x-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--x-mute);
+.pg-cms .cm-tag{display:inline-block;font-family:var(--x-mono);font-size:10.5px;letter-spacing:.01em;text-transform:none;color:var(--x-mute);
   border:1px solid var(--x-line);border-radius:30px;padding:5px 11px;margin-bottom:18px;}
 .pg-cms .cm-tag.on{color:#8cc6f0;border-color:rgba(140,198,240,.35);}
 .pg-cms .cm-x li{position:relative;padding:11px 0 11px 30px;font-size:15px;line-height:1.55;color:var(--x-text);border-top:1px solid var(--x-line);}
@@ -48,7 +48,7 @@
 .pg-cms .cm-ask-ico{width:52px;height:52px;border-radius:14px;background:#fff;color:var(--x-blue);display:grid;place-items:center;}
 .pg-cms .cm-ask-ico svg{width:22px;height:22px;}
 .pg-cms .cm-ask p{font-size:18px;line-height:1.6;font-weight:300;}
-.pg-cms .cm-lbl{display:block;font-family:var(--x-mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--x-blue);margin-bottom:10px;}
+.pg-cms .cm-lbl{display:block;font-family:var(--x-mono);font-size:10.5px;letter-spacing:.01em;text-transform:none;color:var(--x-blue);margin-bottom:10px;}
 
 /* FX table + illustration */
 .pg-cms .cm-tscroll{overflow-x:auto;border-radius:var(--x-r);-webkit-overflow-scrolling:touch;}

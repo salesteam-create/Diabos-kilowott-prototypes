@@ -47,7 +47,7 @@
 .pg-pia .pi-val-ico{width:52px;height:52px;border-radius:14px;background:#fff;color:var(--x-blue);display:grid;place-items:center;}
 .pg-pia .pi-val-ico svg{width:22px;height:22px;}
 .pg-pia .pi-val p{font-size:18px;line-height:1.6;font-weight:300;}
-.pg-pia .pi-lbl{display:block;font-family:var(--x-mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--x-blue);margin-bottom:10px;}
+.pg-pia .pi-lbl{display:block;font-family:var(--x-mono);font-size:10.5px;letter-spacing:.01em;text-transform:none;color:var(--x-blue);margin-bottom:10px;}
 
 @media(max-width:1100px){
   .pg-pia .pi-not,.pg-pia .pi-evid{grid-template-columns:1fr;}

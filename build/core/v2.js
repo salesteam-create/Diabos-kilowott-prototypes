@@ -9,6 +9,8 @@
       var on = p.classList.contains('pg-' + name); p.hidden = !on; if (on) found = p;
     });
     if (!found) return;
+    document.querySelectorAll('.x-chrome').forEach(function(c){ c.hidden = !found.classList.contains('v2'); });
+    var vh = document.querySelector('.x-chrome .vh'); if (vh) vh.classList.remove('open');
     var el = anchor ? document.getElementById(anchor) : null;
     if (el) { setTimeout(function(){ el.scrollIntoView({behavior:'smooth', block:'start'}); }, 60); }
     else window.scrollTo(0, 0);
@@ -37,6 +39,13 @@
     box.innerHTML = '<video muted loop playsinline preload="metadata" poster="assets/wave-poster.jpg"><source src="assets/wave.webm" type="video/webm"><source src="assets/wave.mp4" type="video/mp4"></video>';
     el.parentNode.insertBefore(box, el);
     var v = box.querySelector('video'); v.muted = true;
+    if (vio) vio.observe(v); else if (!reduce) v.play();
+  }
+
+  function globe(el){
+    if (el.dataset.done) return; el.dataset.done = 1;
+    el.innerHTML = '<video muted loop playsinline preload="none" poster="assets/globe-poster.jpg" aria-hidden="true"><source src="assets/globe.mp4" type="video/mp4"></video>';
+    var v = el.querySelector('video'); v.muted = true;
     if (vio) vio.observe(v); else if (!reduce) v.play();
   }
 
@@ -177,11 +186,11 @@
 
   /* ---------- header ---------- */
   function header(page){
-    var h = page.querySelector('.vh'); if (!h || h.dataset.on) return; h.dataset.on = 1;
+    var h = document.querySelector('.x-chrome .vh'); if (!h || h.dataset.on) return; h.dataset.on = 1;
     var b = h.querySelector('.vh-burger');
     if (b) b.addEventListener('click', function(){ h.classList.toggle('open'); });
     h.addEventListener('click', function(e){ if (e.target.closest('.vh-mob a')) h.classList.remove('open'); });
-    scrollers.push(function(){ if (!page.hidden) h.classList.toggle('scrolled', window.scrollY > 10); });
+    scrollers.push(function(){ h.classList.toggle('scrolled', window.scrollY > 10); });
   }
 
   /* ---------- left section rail (from the sub-bar anchors) ---------- */
@@ -203,13 +212,14 @@
       rl.forEach(function(a, i){ a.classList.toggle('on', i === cur); });
       var el = document.elementFromPoint(34, window.innerHeight / 2);
       r.classList.toggle('on-dark', !!(el && el.closest('.x-dark, .x-stats:not(.light), .vf, .x-outcome')));
-      var foot = page.querySelector('.x-app'); r.style.opacity = (foot && foot.getBoundingClientRect().top < window.innerHeight * .6) ? 0 : 1;
+      var foot = document.querySelector('.x-chrome .x-app'); r.style.opacity = (foot && foot.getBoundingClientRect().top < window.innerHeight * .6) ? 0 : 1;
     });
   }
 
   function init(page){
     if (!page) return;
     page.querySelectorAll('[data-mesh]').forEach(mesh);
+    page.querySelectorAll('[data-globe]').forEach(globe);
     page.querySelectorAll('[data-words]').forEach(words);
     if (!page.dataset.init){
       page.dataset.init = 1;

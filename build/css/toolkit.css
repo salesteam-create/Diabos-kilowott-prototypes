@@ -10,7 +10,7 @@
 .pg-toolkit .tk-orbit::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;border:1px solid rgba(140,198,240,.3);}
 .pg-toolkit .tk-hub{position:relative;z-index:1;width:112px;height:112px;border-radius:50%;display:grid;place-items:center;text-align:center;font-size:15px;font-weight:500;color:var(--x-navy);
   background:rgba(255,255,255,.92);box-shadow:0 0 0 10px rgba(255,255,255,.12),var(--x-shadow-lg);}
-.pg-toolkit .tk-sat{position:absolute;left:50%;top:50%;font-family:var(--x-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#fff;
+.pg-toolkit .tk-sat{position:absolute;left:50%;top:50%;font-family:var(--x-mono);font-size:11px;letter-spacing:.01em;text-transform:none;color:#fff;
   padding:8px 13px;border-radius:30px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);animation:xFloat 6s ease-in-out infinite;}
 .pg-toolkit .tk-sat.s1{transform:translate(-50%,-50%) translate(0,-125px);margin-top:0;}
 .pg-toolkit .tk-sat.s1,.pg-toolkit .tk-sat.s2,.pg-toolkit .tk-sat.s3,.pg-toolkit .tk-sat.s4{animation:none;}
@@ -34,7 +34,7 @@
 .pg-toolkit .tk-mh{margin-bottom:20px;}
 .pg-toolkit .tk-mh h3{font-size:clamp(24px,2.2vw,32px);font-weight:300;letter-spacing:-.02em;line-height:1.15;}
 .pg-toolkit .tk-lead{font-size:16.5px;line-height:1.75;}
-.pg-toolkit .tk-main h5{font-family:var(--x-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--x-mute);font-weight:500;margin:32px 0 6px;}
+.pg-toolkit .tk-main h5{font-family:var(--x-mono);font-size:11px;letter-spacing:.01em;text-transform:none;color:var(--x-mute);font-weight:500;margin:32px 0 6px;}
 .pg-toolkit .tk-caps{display:grid;grid-template-columns:1fr 1fr;column-gap:28px;}
 .pg-toolkit .tk-caps li:nth-child(2){border-top:0;}
 .pg-toolkit .tk-side{background:var(--x-paper);border-left:1px solid var(--x-line);padding:22px;display:flex;flex-direction:column;gap:14px;}
@@ -43,7 +43,7 @@
 .pg-toolkit .tk-mod:hover .tk-img img{transform:scale(1.04);}
 .pg-toolkit .tk-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,32,57,.05),rgba(5,32,57,.55));}
 .pg-toolkit .tk-asks{position:relative;z-index:1;padding:20px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;height:100%;justify-content:flex-end;}
-.pg-toolkit .tk-ask-h{font-family:var(--x-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#cfe4f5!important;margin-bottom:2px!important;}
+.pg-toolkit .tk-ask-h{font-family:var(--x-mono);font-size:10.5px;letter-spacing:.01em;text-transform:none;color:#cfe4f5!important;margin-bottom:2px!important;}
 .pg-toolkit .tk-asks i{font-style:normal;font-size:14px;color:var(--x-ink);background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
   padding:10px 15px;border-radius:16px 16px 16px 4px;box-shadow:0 8px 20px -10px rgba(6,24,41,.4);}
 .pg-toolkit .tk-asks i:nth-of-type(2){margin-left:22px;}
@@ -52,7 +52,7 @@
 .pg-toolkit .tk-u .x-ico{width:38px;height:38px;margin:0;flex-shrink:0;border-radius:10px;}
 .pg-toolkit .tk-u .x-ico svg{width:18px;height:18px;}
 .pg-toolkit .tk-u p{font-size:14.5px;line-height:1.55;}
-.pg-toolkit .tk-u b{display:block;font-family:var(--x-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--x-blue);font-weight:500;margin-bottom:4px;}
+.pg-toolkit .tk-u b{display:block;font-family:var(--x-mono);font-size:10.5px;letter-spacing:.01em;text-transform:none;color:var(--x-blue);font-weight:500;margin-bottom:4px;}
 
 /* suite badge arrow */
 .pg-toolkit .x-prod .x-badge svg{transition:transform .3s var(--x-ease);}
@@ -60,7 +60,7 @@
 
 /* audience tool tags */
 .pg-toolkit .tk-tags{display:flex;gap:6px;margin-top:auto;padding-top:18px;}
-.pg-toolkit .tk-tags span{font-family:var(--x-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--x-blue);background:var(--x-ice);padding:5px 10px;border-radius:20px;}
+.pg-toolkit .tk-tags span{font-family:var(--x-mono);font-size:10.5px;letter-spacing:.01em;text-transform:none;color:var(--x-blue);background:var(--x-ice);padding:5px 10px;border-radius:20px;}
 
 @media(max-width:1100px){
   .pg-toolkit .tk-glance,.pg-toolkit .tk-mod{grid-template-columns:1fr;}

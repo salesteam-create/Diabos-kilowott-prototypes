@@ -14,7 +14,7 @@
 .pg-charter .cp-or.in{transform:none;}
 
 /* chapter marker */
-.pg-charter .cp-chap{display:flex;align-items:center;justify-content:center;gap:16px;max-width:520px;margin:0 auto 46px;font-family:var(--x-mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;}
+.pg-charter .cp-chap{display:flex;align-items:center;justify-content:center;gap:16px;max-width:520px;margin:0 auto 46px;font-family:var(--x-mono);font-size:11px;letter-spacing:.01em;text-transform:none;}
 .pg-charter .cp-chap span{color:#fff;background:var(--x-deep);padding:7px 12px;border-radius:30px;}
 .pg-charter .cp-chap i{flex:0 0 56px;height:1px;background:linear-gradient(90deg,var(--x-line-2),transparent);}
 .pg-charter .cp-chap b{font-weight:500;color:var(--x-blue);}
@@ -61,12 +61,12 @@
 .pg-charter #charter-process .cp-deliv > div{background:var(--x-paper);border-color:transparent;}
 .pg-charter .cp-sla{display:flex;align-items:center;gap:22px;margin-top:22px;padding:24px 28px;border-radius:var(--x-r);background:var(--x-ice);border:1px solid #d6e9f7;}
 .pg-charter .cp-sla .x-ico{margin:0;flex-shrink:0;background:var(--x-deep);color:#fff;}
-.pg-charter .cp-sla b{display:block;font-family:var(--x-mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--x-blue);font-weight:500;margin-bottom:4px;}
+.pg-charter .cp-sla b{display:block;font-family:var(--x-mono);font-size:11px;letter-spacing:.01em;text-transform:none;color:var(--x-blue);font-weight:500;margin-bottom:4px;}
 .pg-charter .cp-sla p{color:var(--x-ink);font-size:16px;line-height:1.6;}
 
 /* dark laytime: what you get */
 .pg-charter .cp-get{margin-top:22px;border-radius:var(--x-r);padding:30px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);}
-.pg-charter .cp-get h4{font-family:var(--x-mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#8cc6f0;font-weight:500;margin-bottom:20px;}
+.pg-charter .cp-get h4{font-family:var(--x-mono);font-size:11px;letter-spacing:.01em;text-transform:none;color:#8cc6f0;font-weight:500;margin-bottom:20px;}
 .pg-charter .cp-get-g{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}
 .pg-charter .cp-get-g > div{padding:6px 24px;border-left:1px solid rgba(255,255,255,.1);}
 .pg-charter .cp-get-g > div:first-child{border-left:0;padding-left:0;}
@@ -87,7 +87,7 @@
 
 /* laytime clock infographic */
 .pg-charter .cp-clock{display:flex;align-items:center;justify-content:center;gap:0;margin:-16px auto 40px;max-width:900px;}
-.pg-charter .cp-clock span{font-family:var(--x-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--x-navy);padding:8px 14px;border-radius:30px;border:1px solid var(--x-line-2);background:#fff;white-space:nowrap;}
+.pg-charter .cp-clock span{font-family:var(--x-mono);font-size:11px;letter-spacing:.01em;text-transform:none;color:var(--x-navy);padding:8px 14px;border-radius:30px;border:1px solid var(--x-line-2);background:#fff;white-space:nowrap;}
 .pg-charter .cp-clock span.on{background:var(--x-deep);border-color:var(--x-deep);color:#fff;}
 .pg-charter .cp-clock span.ex{border-style:dashed;color:var(--x-accent);}
 .pg-charter .cp-clock i{flex:1;height:1px;min-width:14px;background:var(--x-line-2);position:relative;overflow:hidden;}

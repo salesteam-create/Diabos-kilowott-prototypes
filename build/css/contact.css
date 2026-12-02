@@ -9,7 +9,7 @@
   backdrop-filter:blur(10px);transition:transform .4s var(--x-ease),box-shadow .4s var(--x-ease);font-size:15px;color:var(--x-ink);}
 .pg-contact .ct-q:hover{transform:translateY(-3px);box-shadow:var(--x-shadow);}
 .pg-contact .ct-q .x-ico{margin:0;width:42px;height:42px;border-radius:50%;}
-.pg-contact .ct-q small{display:block;font-family:var(--x-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--x-mute);}
+.pg-contact .ct-q small{display:block;font-family:var(--x-mono);font-size:10px;letter-spacing:.01em;text-transform:none;color:var(--x-mute);}
 .pg-contact .ct-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:stretch;}
 .pg-contact .ct-intro{margin:20px 0 34px;}
 .pg-contact .ct-form{background:var(--x-paper);border:1px solid var(--x-line);border-radius:22px;padding:36px;}
@@ -23,7 +23,7 @@
 .pg-contact .ct-lanes svg{width:100%;height:auto;display:block;}
 .pg-contact .ct-lanes path{stroke-dashoffset:400;animation:ctLane 14s linear infinite;}
 @keyframes ctLane{to{stroke-dashoffset:0;}}
-.pg-contact .ct-lanes div{display:flex;justify-content:space-between;font-family:var(--x-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--x-mute);margin-top:8px;}
+.pg-contact .ct-lanes div{display:flex;justify-content:space-between;font-family:var(--x-mono);font-size:11px;letter-spacing:.01em;text-transform:none;color:var(--x-mute);margin-top:8px;}
 .pg-contact .ct-office{background:#fff;border:1px solid var(--x-line);border-radius:20px;overflow:hidden;transition:transform .5s var(--x-ease),box-shadow .5s var(--x-ease);}
 .pg-contact .ct-office:hover{transform:translateY(-6px);box-shadow:var(--x-shadow-lg);}
 .pg-contact .ct-oimg{aspect-ratio:16/9;position:relative;overflow:hidden;}
@@ -41,3 +41,9 @@
 .pg-contact .ct-note .ct-big a{color:#fff;border-bottom-color:rgba(140,198,240,.6);}
 @media(max-width:1100px){.pg-contact .ct-grid{grid-template-columns:1fr;} .pg-contact .ct-visual{min-height:380px;}}
 @media(max-width:640px){.pg-contact .ct-form{padding:24px 20px;} .pg-contact .ct-q{width:100%;}}
+
+.pg-contact .ct-q{align-items:center!important;}
+.pg-contact .ct-q .x-ico{display:flex!important;align-items:center!important;justify-content:center!important;width:44px;height:44px;border-radius:50%;background:var(--x-pillbg)!important;margin:0!important;flex-shrink:0;}
+.pg-contact .ct-q .x-ico svg{width:19px;height:19px;}
+.pg-contact .ct-q small{letter-spacing:.01em!important;text-transform:none!important;font-size:12px;}
+.pg-contact .ct-note .ct-big{color:var(--x-text)!important;}

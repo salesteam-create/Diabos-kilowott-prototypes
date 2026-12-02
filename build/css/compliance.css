@@ -10,7 +10,7 @@
 /* diligence levels (original "lvl") */
 .pg-compliance .co-lvl{display:flex;flex-direction:column;}
 .pg-compliance .co-lvl-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px;}
-.pg-compliance .co-ln{font-family:var(--x-mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--x-navy);font-weight:500;}
+.pg-compliance .co-ln{font-family:var(--x-mono);font-size:11.5px;letter-spacing:.01em;text-transform:none;color:var(--x-navy);font-weight:500;}
 .pg-compliance .co-depth{display:flex;gap:4px;align-items:flex-end;}
 .pg-compliance .co-depth i{width:8px;border-radius:3px;background:var(--x-line);}
 .pg-compliance .co-depth i:nth-child(1){height:10px;}
@@ -30,7 +30,7 @@
 .pg-compliance .co-note-ico{width:52px;height:52px;border-radius:14px;background:#fff;color:var(--x-blue);display:grid;place-items:center;}
 .pg-compliance .co-note-ico svg{width:22px;height:22px;}
 .pg-compliance .co-note p{font-size:18px;line-height:1.6;font-weight:300;}
-.pg-compliance .co-lbl{display:block;font-family:var(--x-mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--x-blue);margin-bottom:10px;}
+.pg-compliance .co-lbl{display:block;font-family:var(--x-mono);font-size:10.5px;letter-spacing:.01em;text-transform:none;color:var(--x-blue);margin-bottom:10px;}
 
 /* lifecycle checkpoints (original "trail") */
 .pg-compliance .co-life{list-style:none;margin:0 0 64px;padding:0;display:grid;grid-template-columns:repeat(5,1fr);position:relative;}

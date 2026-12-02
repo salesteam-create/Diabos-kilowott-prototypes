@@ -45,7 +45,7 @@
 
 /* callouts */
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-box{position:relative;padding:26px 30px 26px 30px;}
-:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-box h4{font-family:var(--x-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--x-blue);font-weight:500;margin-bottom:10px;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-box h4{font-family:var(--x-mono);font-size:11px;letter-spacing:.01em;text-transform:none;color:var(--x-blue);font-weight:500;margin-bottom:10px;}
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-box p{font-size:16.5px;line-height:1.75;}
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-box p + p{margin-top:8px;}
 
@@ -58,7 +58,7 @@
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl td:first-child{color:var(--x-ink);font-weight:500;}
 
 /* structured: eyebrow inside prose */
-:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-eye{display:block;font-family:var(--x-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--x-blue);font-weight:500;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-eye{display:block;font-family:var(--x-mono);font-size:11px;letter-spacing:.01em;text-transform:none;color:var(--x-blue);font-weight:500;}
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-eye + h2{margin-top:12px;}
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-eye-gap{margin-top:72px;padding-top:40px;border-top:1px solid var(--x-line);}
 
@@ -74,7 +74,7 @@
 /* "already on the record" */
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-record{margin-top:28px;border-radius:var(--x-r);background:var(--x-hero);padding:30px 34px;position:relative;overflow:hidden;}
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-record::after{content:"";position:absolute;right:-120px;top:-120px;width:300px;height:300px;background:radial-gradient(closest-side,rgba(74,163,224,.35),transparent);}
-:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-record span{display:block;font-family:var(--x-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8cc6f0;margin-bottom:10px;position:relative;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-record span{display:block;font-family:var(--x-mono);font-size:11px;letter-spacing:.01em;text-transform:none;color:#8cc6f0;margin-bottom:10px;position:relative;}
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-record p{color:#fff;font-size:19px;line-height:1.55;font-weight:300;position:relative;}
 
 /* csr initiatives */
@@ -111,7 +111,7 @@
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-cta p{max-width:700px;}
 
 /* ---------- hub ---------- */
-:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .x-h2.up{text-transform:uppercase;letter-spacing:.005em;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .x-h2.up{text-transform:none;letter-spacing:.01em;}
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-hub-hero{padding:96px 0 96px;}
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-hub-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-pol{display:flex;flex-direction:column;background:#fff;border:1px solid var(--x-line);border-radius:var(--x-r);padding:32px 30px 28px;position:relative;overflow:hidden;
@@ -200,7 +200,7 @@
   :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl tbody,:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl tr,:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl td{display:block;}
   :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl tr{border:1px solid var(--x-line);border-radius:var(--x-r-sm);background:#fff;padding:6px 0;margin-bottom:10px;}
   :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl td{border:0;padding:8px 16px;}
-  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl td::before{content:attr(data-label);display:block;font-family:var(--x-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--x-mute);font-weight:500;margin-bottom:2px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl td::before{content:attr(data-label);display:block;font-family:var(--x-mono);font-size:10px;letter-spacing:.01em;text-transform:none;color:var(--x-mute);font-weight:500;margin-bottom:2px;}
   :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-record{padding:26px 24px;}
   :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-fig{aspect-ratio:16/10;}
   :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-hero{padding:48px 0 64px;}

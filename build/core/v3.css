@@ -290,3 +290,25 @@
 .v2 .bl-ahero{background:#fff!important;}
 .v2 .bl-ahero .x-vid{opacity:.9;-webkit-mask-image:linear-gradient(90deg,transparent 10%,#000 70%);mask-image:linear-gradient(90deg,transparent 10%,#000 70%);}
 .v2 .bl-lead::first-letter{color:var(--x-ink)!important;}
+
+/* ---------- fixes round 3 ---------- */
+/* closing section is light now: force readable text whatever the page css says */
+.v2 .x-cta :is(p,span,small,li,em,div,h3,h4,cite){color:var(--x-text)!important;}
+.v2 .x-cta :is(h2,b,strong,a:not(.x-btn)){color:var(--x-ink)!important;}
+.v2 .x-cta .x-btn-white,.v2 .x-cta .x-btn-dark,.v2 .x-cta .x-btn-white *{color:#fff!important;}
+.v2 .x-cta .x-btn-ghost,.v2 .x-cta .x-btn-line{color:var(--x-ink)!important;}
+.v2 .x-cta [class*="note"],.v2 .x-cta [class*="fine"],.v2 .x-cta [class*="source"]{color:var(--x-mute)!important;}
+/* rail: dots in one straight column */
+.v2 nav.x-rail{align-items:flex-start;}
+.v2 .x-rail a{justify-content:flex-start;width:auto;}
+/* no status lights / window dots anywhere */
+.v2 .t-dots,.v2 .t-live,.v2 .sa-live i,.v2 .t-ov .x-cap::before,.v2 .x-tagchip i{display:none!important;}
+/* small labels everywhere: sentence case, no wide tracking */
+.v2 .x-kicker{text-transform:none;letter-spacing:.01em;font-size:13px;}
+.v2 .x-case-img .x-big span,.v2 .x-kv span,.v2 .x-case h4,.v2 .x-toc h5,.v2 .x-table th,.v2 .x-prose th,.v2 .x-float h4,.v2 .x-outcome h4,.v2 .x-stat span{text-transform:none!important;letter-spacing:.01em!important;}
+/* globe video block (used sparingly) */
+.v2 .x-globe{position:relative;aspect-ratio:1;max-width:560px;width:100%;margin:0 auto;}
+.v2 .x-globe video{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;display:block;}
+.v2 .x-dark .x-globe video{mix-blend-mode:screen;filter:invert(1);}
+.x-chrome{display:contents;}
+.x-chrome[hidden]{display:none!important;}

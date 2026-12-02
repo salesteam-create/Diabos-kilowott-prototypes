@@ -34,12 +34,23 @@ for name in PAGES:
     html = open(p, encoding='utf-8').read()
     t = re.search(r'<!--\s*title:\s*(.*?)\s*-->', html)
     title = t.group(1) if t else 'Diabos'
-    out_pages.append(f'<div class="pg pg-{name} v2" data-title="{title}" hidden>\n{header}\n<main>\n{html}\n</main>\n{footer}\n</div>')
+    html = re.sub(r'loading="eager"', 'loading="lazy"', html)
+    html = re.sub(r'<img(?![^>]*\bloading=)', '<img loading="lazy"', html)
+    html = re.sub(r'<img(?![^>]*\bdecoding=)', '<img decoding="async"', html)
+    out_pages.append(f'<div class="pg pg-{name} v2" data-title="{title}" hidden>\n<main>\n{html}\n</main>\n</div>')
+
+def mincss(c):
+    c = re.sub(r'/\*.*?\*/', '', c, flags=re.S)
+    c = re.sub(r'\s+', ' ', c)
+    c = re.sub(r'\s*([{};,>])\s*', r'\1', c)
+    c = re.sub(r':\s+', ':', c)
+    return c.replace(';}', '}').strip()
+v2css = mincss(v2css); home_css = mincss(home_css)
 
 fonts = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,300..700&family=Questrial&display=swap" rel="stylesheet">\n')
 doc = (head_meta + fonts + '<style>' + base_css + '</style>\n<style>/* ===== page: home ===== */' + home_css + '</style>\n<style>\n' + v2css + '\n</style>\n</head>\n<body>\n'
-       + core('icons.svg') + '\n' + home + '\n' + '\n'.join(out_pages) + '\n<script>\n' + core('v2.js') + '\n</script>\n</body>\n</html>\n')
+       + core('icons.svg') + '\n' + home + '\n<div class="v2 x-chrome x-top" hidden>' + header + '</div>\n' + '\n'.join(out_pages) + '\n<div class="v2 x-chrome x-bot" hidden>' + footer + '</div>\n<script>\n' + core('v2.js') + '\n</script>\n</body>\n</html>\n')
 open(OUT, 'w', encoding='utf-8').write(doc)
 open(os.path.join(os.path.dirname(B), 'index.html'), 'w', encoding='utf-8').write(doc)
 
