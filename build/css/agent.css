@@ -5,7 +5,7 @@
 
 /* hero console mock */
 .pg-agent .sa-vis .x-photo{margin-left:70px;aspect-ratio:4/4.6;}
-.pg-agent .x-hero-grid{grid-template-columns:1fr 1fr;gap:56px;}
+@media(min-width:1101px){.pg-agent .x-hero-grid{grid-template-columns:1fr 1fr;gap:56px;}}
 .pg-agent .sa-vis .x-tagchip{top:30px;right:-14px;}
 .pg-agent .sa-con{position:absolute;left:0;right:34px;bottom:34px;border-radius:18px;padding:0 0 16px;overflow:hidden;
   background:rgba(255,255,255,.84);backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);

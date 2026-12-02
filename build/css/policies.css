@@ -143,10 +143,10 @@
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-btns .x-btn{justify-content:center;padding-top:16px;padding-bottom:16px;}
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-fine{display:flex;align-items:center;gap:10px;margin-top:20px;padding-top:18px;border-top:1px solid var(--x-line);font-size:13px;}
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-fine svg{width:15px;height:15px;color:var(--x-blue);flex-shrink:0;}
-:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel{position:relative;border-radius:26px;overflow:hidden;min-height:620px;box-shadow:var(--x-shadow-lg);isolation:isolate;display:flex;align-items:flex-end;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel{position:relative;border-radius:26px;overflow:hidden;min-height:700px;box-shadow:var(--x-shadow-lg);isolation:isolate;display:flex;align-items:flex-end;}
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;}
-:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,32,57,.25) 0%,rgba(5,32,57,.72) 45%,rgba(5,32,57,.94));}
-:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel-in{padding:40px 38px 36px;width:100%;}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,32,57,0) 0%,rgba(5,32,57,.15) 22%,rgba(5,32,57,.86) 48%,rgba(5,32,57,.96));}
+:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel-in{padding:220px 38px 36px;width:100%;}
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel .x-eye{color:#8cc6f0;margin-bottom:14px;}
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-panel h3{color:#fff;font-size:27px;font-weight:300;line-height:1.25;letter-spacing:-.015em;max-width:420px;margin-bottom:22px;}
 :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-rows li{display:flex;gap:14px;padding:11px 0;border-top:1px solid rgba(255,255,255,.12);font-size:15px;line-height:1.5;color:#d3e1ec;}
