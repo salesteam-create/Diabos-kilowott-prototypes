@@ -23,7 +23,7 @@ head_meta = src[:src.index('<style>')]
 
 core = lambda f: open(os.path.join(B, 'core', f), encoding='utf-8').read()
 header, footer = core('header.html'), core('footer.html')
-v2css = core('v2.css') + '\n' + '\n'.join(open(f, encoding='utf-8').read() for f in sorted(glob.glob(os.path.join(B, 'css', '*.css'))))
+v2css = core('v2.css') + '\n' + '\n'.join(open(f, encoding='utf-8').read() for f in sorted(glob.glob(os.path.join(B, 'css', '*.css')))) + '\n' + core('v3.css')
 
 out_pages = []
 missing = []
@@ -37,7 +37,7 @@ for name in PAGES:
     out_pages.append(f'<div class="pg pg-{name} v2" data-title="{title}" hidden>\n{header}\n<main>\n{html}\n</main>\n{footer}\n</div>')
 
 fonts = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-         '<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">\n')
+         '<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,300..700&family=Questrial&display=swap" rel="stylesheet">\n')
 doc = (head_meta + fonts + '<style>' + base_css + '</style>\n<style>/* ===== page: home ===== */' + home_css + '</style>\n<style>\n' + v2css + '\n</style>\n</head>\n<body>\n'
        + core('icons.svg') + '\n' + home + '\n' + '\n'.join(out_pages) + '\n<script>\n' + core('v2.js') + '\n</script>\n</body>\n</html>\n')
 open(OUT, 'w', encoding='utf-8').write(doc)

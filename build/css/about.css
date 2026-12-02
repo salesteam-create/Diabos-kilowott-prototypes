@@ -61,3 +61,10 @@
   .pg-about .ab-tl{left:16px;}
 }
 @media(max-width:640px){ .pg-about .ab-team{grid-template-columns:1fr 1fr;gap:12px;} .pg-about .ab-av{font-size:36px;} .pg-about .ab-person h3{font-size:16px;} .pg-about .ab-lbody{padding:28px 24px;} }
+.pg-about .ab-hero{min-height:min(820px,calc(100vh - 68px));}
+.pg-about .ab-hero .x-vid{-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.12) 0%,rgba(0,0,0,.35) 35%,#000 65%);mask-image:linear-gradient(90deg,rgba(0,0,0,.12) 0%,rgba(0,0,0,.35) 35%,#000 65%);}
+.pg-about .ab-hero .x-display{max-width:980px;font-size:clamp(40px,5.4vw,76px);}
+.pg-about .ab-hero-foot{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:end;margin-top:56px;max-width:1060px;}
+.pg-about .ab-hero-foot .x-lede{margin:0;max-width:540px;}
+.pg-about .ab-hero-foot .x-hero-meta{margin:0;padding:0;border:0;justify-content:flex-end;}
+@media(max-width:900px){.pg-about .ab-hero-foot{grid-template-columns:1fr;gap:28px;}.pg-about .ab-hero-foot .x-hero-meta{justify-content:flex-start;}}
