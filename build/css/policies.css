@@ -189,10 +189,18 @@
   :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-covers,:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-inits,:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-hub-grid{grid-template-columns:1fr;}
   :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel-grid{grid-template-columns:1fr 1fr;gap:10px;}
   :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel{min-height:0;padding:20px 18px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel:last-child{grid-column:1/-1;}
   :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-rel h3{font-size:15px;}
   :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-related{padding:72px 0;}
   :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-contact{padding:18px 20px;}
   :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-box{padding:22px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-tbl{overflow:visible;border:0;background:none;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl table{min-width:0;display:block;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl thead{display:none;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl tbody,:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl tr,:is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl td{display:block;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl tr{border:1px solid var(--x-line);border-radius:var(--x-r-sm);background:#fff;padding:6px 0;margin-bottom:10px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl td{border:0;padding:8px 16px;}
+  :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-prose .pp-tbl td::before{content:attr(data-label);display:block;font-family:var(--x-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--x-mute);font-weight:500;margin-bottom:2px;}
   :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-record{padding:26px 24px;}
   :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pp-fig{aspect-ratio:16/10;}
   :is(.pg-policies,.pg-dpn,.pg-privacy,.pg-quality,.pg-conduct,.pg-abc,.pg-csr,.pg-login) .pl-hero{padding:48px 0 64px;}
