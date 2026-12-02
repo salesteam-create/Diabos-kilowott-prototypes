@@ -1,0 +1,43 @@
+/* ===== Contact (PDF layout, v2 system) ===== */
+.pg-contact .ct-hero{padding:110px 0 100px;}
+.pg-contact .ct-hero .x-display{font-size:clamp(52px,7vw,104px);}
+.pg-contact .ct-lede{max-width:780px!important;font-size:19px!important;}
+.pg-contact .ct-lede a,.pg-contact .ct-intro a,.pg-contact .ct-big a,.pg-contact .x-consent a{color:var(--x-navy);font-weight:500;border-bottom:1px solid rgba(27,111,184,.35);transition:color .2s,border-color .2s;}
+.pg-contact .ct-lede a:hover,.pg-contact .ct-intro a:hover{color:var(--x-blue);border-color:var(--x-blue);}
+.pg-contact .ct-quick{display:flex;flex-wrap:wrap;gap:14px;margin-top:44px;}
+.pg-contact .ct-q{display:flex;align-items:center;gap:14px;padding:12px 22px 12px 12px;border-radius:60px;background:rgba(255,255,255,.75);border:1px solid var(--x-line);
+  backdrop-filter:blur(10px);transition:transform .4s var(--x-ease),box-shadow .4s var(--x-ease);font-size:15px;color:var(--x-ink);}
+.pg-contact .ct-q:hover{transform:translateY(-3px);box-shadow:var(--x-shadow);}
+.pg-contact .ct-q .x-ico{margin:0;width:42px;height:42px;border-radius:50%;}
+.pg-contact .ct-q small{display:block;font-family:var(--x-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--x-mute);}
+.pg-contact .ct-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:stretch;}
+.pg-contact .ct-intro{margin:20px 0 34px;}
+.pg-contact .ct-form{background:var(--x-paper);border:1px solid var(--x-line);border-radius:22px;padding:36px;}
+.pg-contact .ct-visual{position:relative;min-height:520px;}
+.pg-contact .ct-visual .x-img{position:absolute;inset:0;}
+.pg-contact .ct-radar{position:absolute;left:50%;top:38%;width:0;height:0;pointer-events:none;}
+.pg-contact .ct-radar i{position:absolute;left:-90px;top:-90px;width:180px;height:180px;border-radius:50%;border:1px solid rgba(255,255,255,.6);animation:ctPing 4.5s var(--x-ease) infinite;}
+.pg-contact .ct-radar i:nth-child(2){animation-delay:1.5s;} .pg-contact .ct-radar i:nth-child(3){animation-delay:3s;}
+@keyframes ctPing{0%{transform:scale(.2);opacity:.9;}100%{transform:scale(1.8);opacity:0;}}
+.pg-contact .ct-lanes{align-self:end;}
+.pg-contact .ct-lanes svg{width:100%;height:auto;display:block;}
+.pg-contact .ct-lanes path{stroke-dashoffset:400;animation:ctLane 14s linear infinite;}
+@keyframes ctLane{to{stroke-dashoffset:0;}}
+.pg-contact .ct-lanes div{display:flex;justify-content:space-between;font-family:var(--x-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--x-mute);margin-top:8px;}
+.pg-contact .ct-office{background:#fff;border:1px solid var(--x-line);border-radius:20px;overflow:hidden;transition:transform .5s var(--x-ease),box-shadow .5s var(--x-ease);}
+.pg-contact .ct-office:hover{transform:translateY(-6px);box-shadow:var(--x-shadow-lg);}
+.pg-contact .ct-oimg{aspect-ratio:16/9;position:relative;overflow:hidden;}
+.pg-contact .ct-oimg img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--x-ease);}
+.pg-contact .ct-office:hover .ct-oimg img{transform:scale(1.06);}
+.pg-contact .ct-oimg .x-pill{position:absolute;left:18px;top:16px;}
+.pg-contact .ct-obody{padding:28px 28px 30px;}
+.pg-contact .ct-obody h3{font-size:22px;font-weight:400;margin-bottom:18px;}
+.pg-contact .ct-obody li{display:grid;grid-template-columns:20px 1fr;gap:12px;padding:9px 0;font-size:14.5px;line-height:1.55;color:var(--x-text);border-top:1px solid var(--x-line);}
+.pg-contact .ct-obody li:first-child{border-top:0;}
+.pg-contact .ct-obody li svg{width:17px;height:17px;color:var(--x-blue);margin-top:2px;}
+.pg-contact .ct-obody li a{color:var(--x-ink);transition:color .2s;}
+.pg-contact .ct-obody li a:hover{color:var(--x-blue);}
+.pg-contact .ct-note .ct-big{font-weight:300;font-size:clamp(20px,2vw,27px);line-height:1.55;color:#e7f0f7!important;max-width:980px;}
+.pg-contact .ct-note .ct-big a{color:#fff;border-bottom-color:rgba(140,198,240,.6);}
+@media(max-width:1100px){.pg-contact .ct-grid{grid-template-columns:1fr;} .pg-contact .ct-visual{min-height:380px;}}
+@media(max-width:640px){.pg-contact .ct-form{padding:24px 20px;} .pg-contact .ct-q{width:100%;}}
