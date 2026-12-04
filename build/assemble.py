@@ -8,7 +8,7 @@ OUT = os.path.join(os.path.dirname(B), 'diabos-website.html')
 # page order (name, nav title)
 PAGES = ['about','contact','da','cms','pia','agent','compliance','charter','toolkit','dia',
          'tech','system','integration','security',
-         'insights','industry','blogs','blog-hidden-leak','blog-evaluate','blog-90-days',
+         'insights','case-tanker','case-bulk','case-large','case-medium','case-small','industry','blogs','blog-hidden-leak','blog-evaluate','blog-90-days',
          'policies','dpn','privacy','quality','conduct','abc','csr','login']
 
 src = open(SRC, encoding='utf-8').read()

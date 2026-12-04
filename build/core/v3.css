@@ -312,3 +312,5 @@
 .v2 .x-dark .x-globe video{mix-blend-mode:screen;filter:invert(1);}
 .x-chrome{display:contents;}
 .x-chrome[hidden]{display:none!important;}
+
+.v2 .x-crumb-t{color:var(--x-mute);}

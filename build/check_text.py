@@ -19,6 +19,7 @@ name=sys.argv[1]
 orig=open(f'{B}/source/pages/{name}.html',encoding='utf-8').read()
 files=[f'{B}/partials/{name}.html']+[f'{B}/partials/{x}.html' for x in sys.argv[2:]]
 if name=='blogs': files+=sorted(glob.glob(f'{B}/partials/blog-*.html'))
+if name=='insights': files+=sorted(glob.glob(f'{B}/partials/case-*.html'))
 new=' '.join(norm(' '.join(texts(open(f,encoding='utf-8').read()))) for f in files if os.path.exists(f))
 newc=new.replace(' ','')
 miss=[s for s in texts(orig) if s.replace(' ','') not in newc and len(s)>1 and s not in('›','→','←','&rarr;')]

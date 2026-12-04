@@ -4,6 +4,8 @@
 
   /* ---------- router (replaces the original, same data-goto API) ---------- */
   function show(name, anchor){
+    var cm = name === 'insights' && anchor && /^insights-case-(\w+)$/.exec(anchor);
+    if (cm && document.querySelector('.pg-case-' + cm[1])) { name = 'case-' + cm[1]; anchor = null; }
     var found = false;
     document.querySelectorAll('.pg').forEach(function(p){
       var on = p.classList.contains('pg-' + name); p.hidden = !on; if (on) found = p;
