@@ -314,3 +314,7 @@
 .x-chrome[hidden]{display:none!important;}
 
 .v2 .x-crumb-t{color:var(--x-mute);}
+/* globe video: soften the square frame to white, keep the globe intact */
+.v2 .x-globe video{filter:brightness(1.04) contrast(1.03);
+  -webkit-mask-image:radial-gradient(closest-side,#000 86%,rgba(0,0,0,.55) 93%,transparent 100%);
+  mask-image:radial-gradient(closest-side,#000 86%,rgba(0,0,0,.55) 93%,transparent 100%);}
