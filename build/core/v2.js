@@ -10,7 +10,7 @@
     document.querySelectorAll('.pg').forEach(function(p){
       var on = p.classList.contains('pg-' + name); p.hidden = !on; if (on) found = p;
     });
-    if (!found) return;
+    if (!found){ if (name !== 'about') show('about'); return; }
     document.querySelectorAll('.x-chrome').forEach(function(c){ c.hidden = !found.classList.contains('v2'); });
     var vh = document.querySelector('.x-chrome .vh'); if (vh) vh.classList.remove('open');
     var el = anchor ? document.getElementById(anchor) : null;
@@ -233,6 +233,6 @@
 
   var h = (location.hash || '').replace('#', '').split('/');
   if (h[0] && document.querySelector('.pg-' + h[0])) show(h[0], h[1]);
-  else init(document.querySelector('.pg:not([hidden])'));
+  else show('about');
   window.diabosShow = show;
 })();

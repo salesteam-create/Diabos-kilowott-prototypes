@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Assemble the single-file Diabos site: original home page + v2 internal pages."""
+"""Assemble the single-file Diabos site (internal pages only; the home page is not included)."""
 import re, os, glob, sys
 B = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(B, 'source', 'diabos-website_3.html')
@@ -49,8 +49,8 @@ v2css = mincss(v2css); home_css = mincss(home_css)
 
 fonts = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,300..700&family=Questrial&display=swap" rel="stylesheet">\n')
-doc = (head_meta + fonts + '<style>' + base_css + '</style>\n<style>/* ===== page: home ===== */' + home_css + '</style>\n<style>\n' + v2css + '\n</style>\n</head>\n<body>\n'
-       + core('icons.svg') + '\n' + home + '\n<div class="v2 x-chrome x-top" hidden>' + header + '</div>\n' + '\n'.join(out_pages) + '\n<div class="v2 x-chrome x-bot" hidden>' + footer + '</div>\n<script>\n' + core('v2.js') + '\n</script>\n</body>\n</html>\n')
+doc = (head_meta + fonts + '<style>' + base_css  + '</style>\n<style>\n' + v2css + '\n</style>\n</head>\n<body>\n'
+       + core('icons.svg') + '\n<div class="v2 x-chrome x-top">' + header + '</div>\n' + '\n'.join(out_pages) + '\n<div class="v2 x-chrome x-bot">' + footer + '</div>\n<script>\n' + core('v2.js') + '\n</script>\n</body>\n</html>\n')
 open(OUT, 'w', encoding='utf-8').write(doc)
 open(os.path.join(os.path.dirname(B), 'index.html'), 'w', encoding='utf-8').write(doc)
 
