@@ -144,3 +144,21 @@
   .pg-charter .cp-chap{margin-bottom:28px;}
   .pg-charter .cp-doc-b{padding:26px 22px 20px;}
 }
+/* chooser: live wireframe globe between the cards */
+.v2.pg-charter .cp-pick{grid-template-columns:1fr minmax(320px,400px) 1fr;gap:0;align-items:center;}
+.v2.pg-charter .cp-or{align-self:center;}
+.v2.pg-charter .cp-globe{display:block;width:100%;}
+.v2.pg-charter .cp-pick > .x-case{position:relative;}
+.v2.pg-charter .cp-pick > .x-case::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;z-index:3;}
+.v2.pg-charter .cp-n::before{background:#4fb3d9;}
+.v2.pg-charter .cp-s::before{background:#e8871e;}
+.v2.pg-charter .cp-n{transform:translateY(-34px);}
+.v2.pg-charter .cp-s{transform:translateY(34px);}
+.v2.pg-charter .cp-n.in{transform:translateY(-34px);}
+.v2.pg-charter .cp-s.in{transform:translateY(34px);}
+@media(max-width:1100px){.v2.pg-charter .cp-pick{grid-template-columns:1fr 280px 1fr;}}
+@media(max-width:900px){
+  .v2.pg-charter .cp-pick{grid-template-columns:1fr;}
+  .v2.pg-charter .cp-n,.v2.pg-charter .cp-s,.v2.pg-charter .cp-n.in,.v2.pg-charter .cp-s.in{transform:none;}
+  .v2.pg-charter .cp-or{max-width:320px;width:100%;margin:0 auto;}
+}
