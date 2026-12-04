@@ -59,22 +59,20 @@
 </section>
 
 <!-- STATIONS -->
-<section class="x-sec x-paper" id="contact-stations">
+<section class="x-sec ct-stations" id="contact-stations">
+  <div class="ct-gbg" aria-hidden="true"><div class="x-globe" data-globe></div></div>
   <div class="x-wrap">
-    <div class="x-head split">
-      <div>
-        <span class="x-eye" data-r>Offices</span>
-        <h2 class="x-h2" data-words>Global Stations</h2>
-      </div>
-      <div class="ct-globe" aria-hidden="true">
-        <div class="x-globe" data-globe></div>
-      </div>
+    <div class="x-head center">
+      <span class="x-eye" data-r>Offices</span>
+      <h2 class="x-h2" data-words>Global Stations</h2>
     </div>
+    <div class="ct-route" aria-hidden="true" data-r="fade"><i></i><b><span>Dubai</span></b><b><span>Mumbai</span></b><b><span>Pune</span></b></div>
     <div class="x-g3">
       <article class="ct-office" data-r>
         <div class="ct-oimg"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=75" alt="Dubai skyline" loading="lazy"></div>
         <div class="ct-obody">
           <h3>Dubai, UAE</h3>
+          <div class="ct-meta"><span>25.12° N · 55.38° E</span><span class="ct-time" data-tz="Asia/Dubai" data-ab="GST"></span></div>
           <ul>
             <li><svg><use href="#i-pin"/></svg><span>Office No, 702 Wing I, HQ Building, Dubai Silicon Oasis, P.O Box 341316, Dubai, UAE.</span></li>
             <li><svg><use href="#i-phone"/></svg><a href="tel:+97143724025">+97143724025</a></li>
@@ -86,6 +84,7 @@
         <div class="ct-oimg"><img src="https://images.unsplash.com/photo-1595658658481-d53d3f999875?auto=format&fit=crop&w=900&q=75" alt="Gateway of India, Mumbai" loading="lazy"></div>
         <div class="ct-obody">
           <h3>Mumbai, India</h3>
+          <div class="ct-meta"><span>19.04° N · 72.86° E</span><span class="ct-time" data-tz="Asia/Kolkata" data-ab="IST"></span></div>
           <ul>
             <li><svg><use href="#i-pin"/></svg><span>Registered office 801, 8th floor, C wing, Godrej Coliseum, off Somaiya Road, Sion Mumbai 400022</span></li>
             <li><svg><use href="#i-phone"/></svg><a href="tel:+912066791100">+912066791100 / 11</a></li>
@@ -97,6 +96,7 @@
         <div class="ct-oimg"><img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=900&q=75" alt="Bright modern office interior" loading="lazy"></div>
         <div class="ct-obody">
           <h3>Pune, India</h3>
+          <div class="ct-meta"><span>18.47° N · 73.97° E</span><span class="ct-time" data-tz="Asia/Kolkata" data-ab="IST"></span></div>
           <ul>
             <li><svg><use href="#i-pin"/></svg><span>3rd Floor, Building 4 A, SP innfoCity, Survey #209, Pune Saswad Road, Fursungi, Pune 412308, India.</span></li>
             <li><svg><use href="#i-phone"/></svg><a href="tel:+912066791100">+912066791100 / 11</a></li>
@@ -120,3 +120,12 @@
     </div>
   </div>
 </section>
+<script id="ct-time-js">
+/* Global Stations: live local time per office */
+(function(){
+  var els = document.querySelectorAll('.pg-contact .ct-time'); if (!els.length) return;
+  function tick(){ var now = new Date(); els.forEach(function(el){
+    try { el.textContent = now.toLocaleTimeString('en-GB', {hour:'2-digit', minute:'2-digit', timeZone: el.getAttribute('data-tz')}) + ' ' + el.getAttribute('data-ab'); } catch(e) { el.textContent = el.getAttribute('data-ab'); } }); }
+  tick(); setInterval(tick, 30000);
+})();
+</script>
