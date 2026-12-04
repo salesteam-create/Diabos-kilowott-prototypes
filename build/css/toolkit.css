@@ -258,3 +258,14 @@
 .v2.pg-toolkit .tw-phone{opacity:0;transition:transform .7s cubic-bezier(.2,.7,.2,1),opacity .35s;}
 .v2.pg-toolkit .tw-phone.open{opacity:1;}
 @media(max-width:640px){.v2.pg-toolkit .tw-item{grid-template-columns:1fr;gap:4px;} .v2.pg-toolkit .tw-lh{grid-template-columns:1fr 1fr;}}
+/* phone: screens clipped to the glass, no bleed into the bezel */
+.v2.pg-toolkit .tw-ps{inset:9px;overflow:hidden;transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .35s ease;}
+.v2.pg-toolkit .tw-phone.push .tw-ps1{transform:translateX(-30%);opacity:0;}
+.v2.pg-toolkit .tw-ps2{opacity:0;}
+.v2.pg-toolkit .tw-phone.push .tw-ps2{opacity:1;}
+.v2.pg-toolkit .tw-pgrid{gap:7px;}
+.v2.pg-toolkit .tw-pgrid span{padding:10px 4px 8px;}
+.v2.pg-toolkit .tw-pgrid svg{width:20px;height:20px;margin-bottom:5px;}
+.v2.pg-toolkit .tw-pbtns{position:absolute;left:14px;right:14px;bottom:16px;display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+.v2.pg-toolkit .tw-pbtns span{text-align:center;font-size:10px;color:#fff;border-radius:6px;padding:8px 0;background:#0b5aa6;}
+.v2.pg-toolkit .tw-pbtns span:last-child{background:#f0892b;}

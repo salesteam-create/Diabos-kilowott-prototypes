@@ -169,7 +169,8 @@
             <div class="tw-ps tw-ps2">
               <div class="tw-pid"><b>LND2511000121</b><small>Vessel 3 · Abbot Point</small></div>
               <div class="tw-ptabs2"><span>General Details</span><span class="on">Activity</span></div>
-              <div class="tw-pgrid"><span class="tw-parr"><svg><use href="#i-anchor"/></svg>Arrival</span><span><svg><use href="#i-ship"/></svg>Berthing</span><span><svg><use href="#i-layers"/></svg>Load/Discharge</span><span><svg><use href="#i-handshake"/></svg>Other Services</span><span><svg><use href="#i-flag"/></svg>Departure</span><span><svg><use href="#i-clock"/></svg>Delays</span></div>
+              <div class="tw-pgrid"><span class="tw-parr"><svg><use href="#i-anchor"/></svg>Arrival</span><span><svg><use href="#i-ship"/></svg>Berthing</span><span><svg><use href="#i-layers"/></svg>Load/Discharge</span><span><svg><use href="#i-handshake"/></svg>Other Services</span><span><svg><use href="#i-flag"/></svg>Departure</span><span><svg><use href="#i-clock"/></svg>Delays</span><span><svg><use href="#i-doc"/></svg>Remarks</span><span><svg><use href="#i-calc"/></svg>Holidays</span></div>
+              <div class="tw-pbtns"><span>Save As Draft</span><span>Save</span></div>
             </div>
           </div>
 
@@ -443,7 +444,7 @@
       at(1700, function(){ move('.tw-pv3', .4); });
       at(2200, function(){ click(); $('.tw-pv3').classList.add('tap'); });
       at(2450, function(){ phone.classList.add('push'); });
-      at(2850, function(){ move('.tw-parr'); });
+      at(2850, function(){ move('.tw-parr', .5, .38); });
       at(3350, function(){ click(); $('.tw-parr').classList.add('tap'); });
       at(3700, function(){ var st = $('.tw-v3 .st'); st.className = 'st a'; st.textContent = 'Arrived'; $('.tw-v3').classList.add('flash');
         $('.tw-exp').textContent = '3'; $('.tw-arr').textContent = '2'; $('.tw-exp').classList.add('bump'); $('.tw-arr').classList.add('bump'); });
