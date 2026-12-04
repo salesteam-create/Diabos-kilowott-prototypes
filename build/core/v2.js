@@ -222,6 +222,7 @@
     if (!page) return;
     page.querySelectorAll('[data-mesh]').forEach(mesh);
     page.querySelectorAll('[data-globe]').forEach(globe);
+    page.querySelectorAll('video[data-autoplay]').forEach(function(v){ if (v.dataset.on) return; v.dataset.on = 1; v.muted = true; if (vio) vio.observe(v); else if (!reduce) v.play(); });
     page.querySelectorAll('[data-words]').forEach(words);
     if (!page.dataset.init){
       page.dataset.init = 1;
