@@ -318,3 +318,53 @@
 .v2 .x-globe video{filter:brightness(1.04) contrast(1.03);
   -webkit-mask-image:radial-gradient(closest-side,#000 86%,rgba(0,0,0,.55) 93%,transparent 100%);
   mask-image:radial-gradient(closest-side,#000 86%,rgba(0,0,0,.55) 93%,transparent 100%);}
+
+/* =====================================================================
+   Round 5: cohesive scaling across laptop widths + sentence-case titles
+   The 1920 layout is the reference. Between 1100px and 1800px the whole
+   page (header, content, footer) renders at the same proportions using
+   CSS zoom, so margins, grids and type keep the 1920 relationships and
+   text stays crisp (zoom re-lays out; it does not scale a bitmap).
+   ===================================================================== */
+@media (min-width:1101px) and (max-width:1279px){ .v2.pg,.v2 .vh,.v2 .x-app,.v2 .vf{zoom:.78;} }
+@media (min-width:1280px) and (max-width:1439px){ .v2.pg,.v2 .vh,.v2 .x-app,.v2 .vf{zoom:.84;} }
+@media (min-width:1440px) and (max-width:1599px){ .v2.pg,.v2 .vh,.v2 .x-app,.v2 .vf{zoom:.88;} }
+@media (min-width:1600px) and (max-width:1799px){ .v2.pg,.v2 .vh,.v2 .x-app,.v2 .vf{zoom:.93;} }
+@media (min-width:2200px){ .v2.pg,.v2 .vh,.v2 .x-app,.v2 .vf{zoom:1.12;} }
+
+/* no all-caps titles or labels anywhere (acronyms in the copy stay as written) */
+.v2 main *,.v2 main *::before,.v2 main *::after,.v2 .vh *,.v2 .vf *{text-transform:none!important;}
+
+/* type scale: fixed on desktop (zoom handles laptops), fluid only below 1100px */
+.v2 .x-display,.v2 .x-display.up{font-size:60px;line-height:1.06;letter-spacing:-.022em;font-weight:400;}
+.v2 .x-h2{font-size:42px;line-height:1.12;letter-spacing:-.018em;font-weight:400;}
+.v2 .x-cta h2{font-size:48px;line-height:1.1;letter-spacing:-.02em;}
+.v2 .x-lede{font-size:17.5px;line-height:1.65;}
+.v2 .x-hero .x-lede{font-size:18.5px;}
+@media (max-width:1100px){
+  .v2 .x-display,.v2 .x-display.up{font-size:clamp(34px,6.4vw,52px);}
+  .v2 .x-h2{font-size:clamp(28px,4.6vw,38px);}
+  .v2 .x-cta h2{font-size:clamp(30px,5vw,42px);}
+  .v2 .x-hero .x-lede,.v2 .x-lede{font-size:16.5px;}
+}
+
+/* spacing rhythm: 8px grid */
+.v2 .x-sec{padding:128px 0;}
+.v2 .x-sec.tight{padding:96px 0;}
+.v2 .x-head{margin-bottom:64px;}
+.v2 .x-head .x-h2 + .x-lede{margin-top:24px;}
+.v2 .x-eye,.v2 .x-pill{margin-bottom:24px;}
+.v2 .x-hero{min-height:0;padding:112px 0 128px;}
+.v2 .x-hero .x-lede{margin-top:24px;}
+.v2 .x-actions{margin-top:40px;}
+.v2 .x-hero-grid{gap:80px;}
+.v2 .x-cta{padding:160px 0 152px;}
+@media (max-width:900px){
+  .v2 .x-sec{padding:80px 0;} .v2 .x-head{margin-bottom:40px;}
+  .v2 .x-hero{padding:64px 0 80px;} .v2 .x-hero-grid{gap:48px;} .v2 .x-cta{padding:104px 0;}
+}
+/* headings wrap naturally with balanced lines (no orphaned words from hard breaks) */
+.v2 main :is(h1,h2,h3){text-wrap:balance;}
+.v2 main p{text-wrap:pretty;}
+.v2 .x-display br,.v2 .x-h2 br,.v2 .x-cta h2 br{display:none;}
+.v2 .x-display br + *,.v2 .x-display br + em{margin-left:.26em;}

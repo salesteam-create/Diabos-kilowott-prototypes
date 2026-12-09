@@ -378,8 +378,8 @@
   function at(ms, fn){ timers.push(setTimeout(fn, ms)); }
   function clear(){ timers.forEach(clearTimeout); timers = []; }
   function point(el, fx, fy){
-    var s = stage.getBoundingClientRect(), r = el.getBoundingClientRect();
-    return [(r.left - s.left + r.width * (fx == null ? .5 : fx)) / scale, (r.top - s.top + r.height * (fy == null ? .55 : fy)) / scale];
+    var s = stage.getBoundingClientRect(), r = el.getBoundingClientRect(), k = s.width / 960;
+    return [(r.left - s.left + r.width * (fx == null ? .5 : fx)) / k, (r.top - s.top + r.height * (fy == null ? .55 : fy)) / k];
   }
   function move(sel, fx, fy){ var el = typeof sel === 'string' ? $(sel) : sel; if (!el) return; var p = point(el, fx, fy); cur.style.transform = 'translate(' + p[0] + 'px,' + p[1] + 'px)'; }
   function click(){ cur.classList.remove('click'); void cur.offsetWidth; cur.classList.add('click'); }

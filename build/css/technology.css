@@ -107,7 +107,7 @@
 /* ---------- detail blocks: text + numbered rows ---------- */
 :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-block{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start;}
 :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-block + .t-block{margin-top:88px;padding-top:88px;border-top:1px solid var(--x-line);}
-.v2:is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-block h3{font-weight:400;text-transform:uppercase;font-size:clamp(26px,2.6vw,38px);line-height:1.1;letter-spacing:-.008em;margin-bottom:20px;}
+.v2:is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-block h3{font-weight:400;font-size:clamp(26px,2.6vw,38px);line-height:1.1;letter-spacing:-.008em;margin-bottom:20px;}
 :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-block > div > p{font-size:16.5px;line-height:1.7;}
 :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-block .x-img{margin-top:34px;aspect-ratio:16/10;}
 :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-rows{border-top:1px solid var(--x-line-2);}
