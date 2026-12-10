@@ -188,3 +188,10 @@
 .v2.pg-charter .cp-dark .cp-cs{color:var(--x-or)!important;}
 .v2.pg-charter .cp-dark li{color:#d3dde7!important;border-top-color:rgba(255,255,255,.12)!important;}
 .v2.pg-charter .cp-dark li::before{background:var(--x-or)!important;}
+/* Turnaround: navy highlight, same as other callouts */
+.v2.pg-charter .cp-sla{background:var(--x-hero)!important;border:0!important;border-radius:18px;padding:40px 48px!important;margin-top:40px;position:relative;overflow:hidden;isolation:isolate;text-align:center;}
+.v2.pg-charter .cp-sla::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--x-ocean) center/cover;opacity:.18;}
+.v2.pg-charter .cp-sla > div{display:block!important;border:0!important;padding:0!important;}
+.v2.pg-charter .cp-sla b{display:block;color:var(--x-or)!important;font-size:19px!important;font-weight:600!important;margin-bottom:12px;}
+.v2.pg-charter .cp-sla p{max-width:780px;margin:0 auto;color:#fff!important;font-size:21px!important;line-height:1.5!important;font-weight:500!important;text-wrap:balance;}
+@media(max-width:640px){.v2.pg-charter .cp-sla{padding:28px 22px!important;} .v2.pg-charter .cp-sla p{font-size:17.5px!important;}}
