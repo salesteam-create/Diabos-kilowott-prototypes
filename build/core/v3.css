@@ -403,3 +403,4 @@
 .v2 .x-hero{padding:88px 0 96px;}
 @media (max-width:900px){ .v2 .x-sec{padding:64px 0;} .v2 .x-head{margin-bottom:32px;} .v2 .x-cta{padding:80px 0;} .v2 .x-hero{padding:56px 0 64px;} }
 .v2 main .x-cta h2 + p,.v2 main .x-cta p{margin-top:14px;}
+.v2 main .x-cta h2 + p,.v2 main .x-cta p{margin-top:6px;} .v2 main .x-cta h2{line-height:1.06;}
