@@ -225,3 +225,5 @@
 @media(max-width:640px){.v2.pg-integration .t-steps4{grid-template-columns:1fr!important;}}
 /* Card tone: site tint (reference) */
 .v2.pg-integration .t-ccards li,.v2.pg-system .t-cap{background:linear-gradient(180deg,var(--x-tint) 0%,var(--x-tint-2) 100%)!important;border-color:var(--x-tint-line)!important;}
+.v2.pg-integration .t-sys-globe{max-width:440px!important;margin:24px auto 0!important;}
+@media(max-width:640px){.v2.pg-integration .t-sys-globe{max-width:300px!important;}}
