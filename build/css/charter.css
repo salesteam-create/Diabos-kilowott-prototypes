@@ -196,3 +196,4 @@
 .v2.pg-charter .cp-sla p{max-width:780px;margin:0 auto;color:#fff!important;font-size:21px!important;line-height:1.5!important;font-weight:500!important;text-wrap:balance;}
 @media(max-width:640px){.v2.pg-charter .cp-sla{padding:28px 22px!important;} .v2.pg-charter .cp-sla p{font-size:17.5px!important;}}
 .v2.pg-charter .cp-dark::after{display:none!important;}
+.v2.pg-charter .x-aud .x-ico{margin-bottom:16px;}

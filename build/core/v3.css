@@ -516,3 +516,4 @@
 .v2 main a .x-badge{background:var(--x-deep)!important;color:#fff!important;font-weight:500!important;padding:9px 16px!important;transition:background .25s;}
 .v2 main a:hover .x-badge{background:#163257!important;}
 .v2 main a .x-badge svg{color:#fff!important;}
+.v2 .x-timeline .x-prog{max-height:calc(100% - 16px);}
