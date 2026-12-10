@@ -489,3 +489,10 @@
 /* a section title that follows other content in the same section gets the standard section gap above it */
 .v2 main .x-wrap > :not(.x-head) + .x-head{margin-top:88px;}
 @media (max-width:900px){ .v2 main .x-wrap > :not(.x-head) + .x-head{margin-top:64px;} }
+/* step blocks: separate cards, no connector line */
+.v2 main .x-steps{background:none!important;border:0!important;border-radius:0;overflow:visible;gap:16px;}
+.v2 main .x-step{background:#fff;border:1px solid var(--x-line)!important;border-radius:16px;padding:28px 28px 30px;}
+.v2 main .x-sec:not(.x-paper):not(.x-dark) .x-step{background:linear-gradient(180deg,var(--x-tint),var(--x-tint-2));border-color:var(--x-tint-line)!important;}
+.v2 main .x-step .x-stepno{margin-bottom:22px;}
+.v2 main .x-step .x-stepno i{display:none!important;}
+@media(max-width:900px){.v2 main .x-step{border-top:1px solid var(--x-line)!important;}}
