@@ -496,3 +496,13 @@
 .v2 main .x-step .x-stepno{margin-bottom:22px;}
 .v2 main .x-step .x-stepno i{display:none!important;}
 @media(max-width:900px){.v2 main .x-step{border-top:1px solid var(--x-line)!important;}}
+
+/* ===== orange accent on all numbers and icons (product mock-ups keep app colours) ===== */
+.v2 main :is(.x-row b small,.x-tl > b,.cm-step > i,li > i,li > small,.t-cap-no,.bl-q > span,.pp-cover-top > i,.x-num){color:var(--x-or)!important;}
+.v2 main div > small:only-child,.v2 main div > small:first-child{color:var(--x-or);}
+.v2 main .x-tl > b{border-color:rgba(224,128,32,.35)!important;}
+.v2 main .x-tl.in > b{border-color:var(--x-or)!important;}
+.v2 main svg:has(> use){color:var(--x-or);}
+.v2 main :is(.x-btn,.x-store,.tw-stage,[class^="sa-"],[class*=" sa-"],.cs-backlink) svg:has(> use){color:inherit;}
+.v2 main .x-btn-line svg,.v2 main .x-btn-ghost svg{color:var(--x-or)!important;}
+.v2 main .x-prod .x-go,.v2 main .t-go{color:var(--x-or);}
