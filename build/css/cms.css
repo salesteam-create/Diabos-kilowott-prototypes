@@ -106,3 +106,10 @@
 .v2.pg-cms .cm-note{margin-top:22px!important;}
 .v2.pg-cms .cm-step.done i{color:#fff!important;}
 .v2.pg-cms .x-aud .x-ico{margin-bottom:16px;}
+/* Savings & Benefits: list rows stretch to the image height */
+.v2.pg-cms .cm-save{align-items:stretch!important;}
+.v2.pg-cms .cm-save > div:last-child{display:flex;flex-direction:column;}
+.v2.pg-cms .cm-save .cm-deliv{flex:1;grid-auto-rows:1fr;align-content:stretch;}
+.v2.pg-cms .cm-save .cm-deliv > div{display:flex;align-items:center;padding:14px 0;}
+.v2.pg-cms .cm-save .cm-deliv > div:nth-last-child(-n+2){border-bottom:1px solid var(--x-line);}
+@media(max-width:1100px){.v2.pg-cms .cm-save .cm-deliv{grid-auto-rows:auto;}}
