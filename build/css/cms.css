@@ -120,3 +120,4 @@
 .v2.pg-cms .cm-ask p{max-width:780px;margin:0 auto;font-size:21px!important;line-height:1.5!important;font-weight:500!important;color:var(--x-ink)!important;text-wrap:balance;}
 @media(max-width:640px){.v2.pg-cms .cm-ask{padding:28px 22px!important;} .v2.pg-cms .cm-ask p{font-size:17.5px!important;}}
 .v2.pg-cms .cm-ask .cm-lbl{font-size:19px!important;font-weight:600!important;letter-spacing:-.005em!important;margin-bottom:12px;}
+.v2.pg-cms .cm-ask{background:linear-gradient(180deg,var(--x-tint) 0%,var(--x-tint-2) 100%)!important;border-color:var(--x-tint-line)!important;}
