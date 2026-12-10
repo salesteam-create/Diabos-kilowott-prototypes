@@ -418,3 +418,15 @@
 @media (max-width:900px){.v2.pg-login .pl-access{padding:64px 0;}}
 /* centred intro text: comfortable measure, long single lines become two balanced lines */
 .v2 main :is(.x-head .x-lede,.x-cta p,.ab-vision .x-lede){max-width:640px!important;text-wrap:balance;}
+
+/* ===== numbered cards: number inline before the title, compact (site-wide) ===== */
+.v2 main .x-card:has(> .x-num){display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:baseline;align-content:start;padding:24px 26px 26px;}
+.v2 main .x-card:has(> .x-num) > *{grid-column:1/-1;}
+.v2 main .x-card:has(> .x-num) > .x-num{grid-column:1;position:static!important;display:inline;margin:0!important;font-size:14px;font-weight:500;color:var(--x-blue);}
+.v2 main .x-card:has(> .x-num) > h3{grid-column:2;margin:0!important;font-size:18px;line-height:1.35;}
+.v2 main .x-card:has(> .x-num) > .x-ico{display:none!important;}
+.v2 main .x-card:has(> .x-num) > :is(p,ul,div):not(.x-ico){margin-top:10px;}
+.v2 main .x-card:has(> .x-num) > p{font-size:14.5px;line-height:1.6;}
+/* centred intros: one wider block */
+.v2 main :is(.x-head .x-lede,.x-cta p,.ab-vision .x-lede){max-width:720px!important;}
+.v2 main :is(.x-eye,.x-pill){margin-bottom:12px!important;} .v2 main .x-hero :is(.x-eye,.x-pill){margin-bottom:16px!important;}
