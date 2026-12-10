@@ -512,3 +512,7 @@
 /* step number: always visible; hover fills the circle in the accent */
 .v2 main .x-step .x-stepno b{color:var(--x-or)!important;background:#fff!important;}
 .v2 main .x-step:hover .x-stepno b{background:var(--x-or)!important;border-color:var(--x-or)!important;color:#fff!important;}
+/* badges inside linked cards are CTAs: use the button colour */
+.v2 main a .x-badge{background:var(--x-deep)!important;color:#fff!important;font-weight:500!important;padding:9px 16px!important;transition:background .25s;}
+.v2 main a:hover .x-badge{background:#163257!important;}
+.v2 main a .x-badge svg{color:#fff!important;}
