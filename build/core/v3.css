@@ -469,3 +469,20 @@
 .v2 main .x-dots li::before,.v2 main .x-case .x-dots li::before{background:var(--x-or)!important;opacity:1!important;}
 .v2 main .x-case-foot .x-link svg{color:var(--x-or);}
 .v2 main .x-step .x-stepno b{color:var(--x-or);}
+/* case cards: compact so a card fits one laptop screen */
+.v2 main .x-case-img{aspect-ratio:16/6.2;}
+.v2 main .x-case-img .x-big b{font-size:38px;}
+.v2 main .x-case-img .x-big{bottom:16px;left:24px;}
+.v2 main .x-case-img .x-pill{top:16px;left:20px;}
+.v2 main .x-case-body{padding:20px 24px 22px;}
+.v2 main .x-case-body h3{font-size:20px;margin-bottom:4px;}
+.v2 main .x-case-body > p{font-size:14.5px;line-height:1.55;}
+.v2 main .x-kv{margin:14px 0 12px;gap:10px;}
+.v2 main .x-kv > div,.v2 main .x-kv > div + div{padding:10px 14px!important;}
+.v2 main .x-kv b{font-size:20px!important;margin-top:2px!important;}
+.v2 main .x-kv span{font-size:12.5px!important;}
+.v2 main .x-case h4{margin:0 0 2px!important;font-size:13.5px!important;}
+.v2 main .x-case .x-dots li{font-size:15px;padding:6px 0 6px 20px;}
+.v2 main .x-case .x-dots li::before{top:15px;}
+.v2 main .x-case-foot{padding-top:14px;}
+.v2 main .x-case-foot .x-link{padding:12px 18px;font-size:14.5px;}
