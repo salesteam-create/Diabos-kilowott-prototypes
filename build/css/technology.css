@@ -256,3 +256,4 @@
 .v2.pg-security .t-note p{max-width:900px;margin:0 auto;color:#fff!important;font-size:19px!important;line-height:1.55!important;font-weight:500!important;text-wrap:balance;}
 @media(max-width:640px){.v2.pg-security .t-note{padding:28px 22px!important;} .v2.pg-security .t-note p{font-size:16.5px!important;}}
 .v2.pg-security .t-note p a{color:#fff!important;border-bottom:1px solid var(--x-or)!important;text-decoration:none;} .v2.pg-security .t-note p a:hover{color:var(--x-or)!important;}
+@media(min-width:641px) and (max-width:1100px){.v2.pg-security .t-caps.n5{grid-template-columns:1fr 1fr!important;} .v2.pg-security .t-caps.n5 > :last-child{grid-column:1/-1!important;}}
