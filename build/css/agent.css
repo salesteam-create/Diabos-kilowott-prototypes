@@ -169,3 +169,11 @@
 .v2.pg-agent .sa-ben .x-col.hl .x-ico{color:var(--x-or)!important;}
 .v2.pg-agent .sa-ben .x-checks li{flex:0 0 auto!important;display:block!important;}
 .v2.pg-agent .sa-ben .x-checks li::before{top:21px!important;}
+/* Outcome callout: same highlight as PIA expected value / CMS questions */
+.v2.pg-agent .sa-out{background:var(--x-hero);min-height:0;display:block;border-radius:18px;isolation:isolate;text-align:center;padding:40px 48px;}
+.v2.pg-agent .sa-out img{display:none;}
+.v2.pg-agent .sa-out::after{z-index:-1;background:var(--x-ocean) center/cover;opacity:.18;}
+.v2.pg-agent .sa-out-in{padding:0;max-width:780px;margin:0 auto;}
+.v2.pg-agent .sa-out-in .x-eye{background:none!important;padding:0!important;border:0!important;color:var(--x-or)!important;font-size:19px!important;font-weight:600!important;margin-bottom:12px;display:block;}
+.v2.pg-agent .sa-out-in p{color:#fff;font-size:21px;line-height:1.5;font-weight:500;letter-spacing:0;text-wrap:balance;}
+@media(max-width:640px){.v2.pg-agent .sa-out{padding:28px 22px;} .v2.pg-agent .sa-out-in p{font-size:17.5px;}}
