@@ -181,3 +181,10 @@
 .v2.pg-charter .cp-trail .t:not(:last-child)::after{content:"";position:absolute;right:-26px;top:50%;width:16px;height:16px;transform:translateY(-50%);background:#a9b6c3;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;}
 @media(max-width:1100px){.v2.pg-charter .cp-trail{gap:28px 36px;} .v2.pg-charter .cp-trail .t:nth-child(3)::after{display:none;}}
 @media(max-width:640px){.v2.pg-charter .cp-trail{grid-template-columns:1fr 1fr;gap:16px;} .v2.pg-charter .cp-trail .t::after{display:none;}}
+/* Why it matters: brand dark blue */
+.v2.pg-charter .cp-dark{background:var(--x-hero)!important;border-color:var(--x-hero)!important;position:relative;overflow:hidden;isolation:isolate;}
+.v2.pg-charter .cp-dark::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--x-ocean) center/cover;opacity:.18;}
+.v2.pg-charter .cp-dark h3{color:#fff!important;}
+.v2.pg-charter .cp-dark .cp-cs{color:var(--x-or)!important;}
+.v2.pg-charter .cp-dark li{color:#d3dde7!important;border-top-color:rgba(255,255,255,.12)!important;}
+.v2.pg-charter .cp-dark li::before{background:var(--x-or)!important;}
