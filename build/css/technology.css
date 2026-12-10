@@ -248,3 +248,10 @@
 .v2.pg-security .t-caps.n5 .t-cap p{font-size:15px;}
 @media(max-width:1100px){.v2.pg-security .t-caps.n5{grid-template-columns:repeat(3,1fr)!important;}}
 @media(max-width:640px){.v2.pg-security .t-caps.n5{grid-template-columns:1fr!important;}}
+/* Security incident response note: same dark blue highlight */
+.v2.pg-security .t-note{background:var(--x-hero)!important;border-color:var(--x-hero)!important;border-radius:18px;padding:40px 48px!important;text-align:center;display:block!important;}
+.v2.pg-security .t-note::before,.v2.pg-security .t-note::after{display:none!important;}
+.v2.pg-security .t-note > div{display:block!important;}
+.v2.pg-security .t-note b{display:block;color:var(--x-or)!important;font-size:19px!important;font-weight:600!important;margin-bottom:12px;}
+.v2.pg-security .t-note p{max-width:900px;margin:0 auto;color:#fff!important;font-size:19px!important;line-height:1.55!important;font-weight:500!important;text-wrap:balance;}
+@media(max-width:640px){.v2.pg-security .t-note{padding:28px 22px!important;} .v2.pg-security .t-note p{font-size:16.5px!important;}}
