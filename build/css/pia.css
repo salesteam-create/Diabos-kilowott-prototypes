@@ -65,3 +65,7 @@
 .v2.pg-pia .pi-not{display:grid!important;grid-template-columns:1fr 1fr!important;gap:22px!important;margin-top:22px;align-items:stretch;}
 .v2.pg-pia .pi-not .x-img{min-height:0;height:100%;}
 @media(max-width:900px){.v2.pg-pia .pi-not{grid-template-columns:1fr!important;}}
+/* audience cards: icons; Expected Value label at card-title size */
+.v2.pg-pia .x-aud .x-ico{margin-bottom:16px;}
+.v2.pg-pia .pi-lbl{display:flex!important;align-items:center;gap:10px;font-size:19px!important;font-weight:500!important;color:var(--x-ink)!important;letter-spacing:-.005em!important;margin-bottom:10px;}
+.v2.pg-pia .pi-lbl .pi-lbl-ic{width:24px;height:24px;color:var(--x-or);flex-shrink:0;}
