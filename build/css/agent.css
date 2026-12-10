@@ -167,3 +167,5 @@
 .v2.pg-agent .sa-ben .x-checks li{flex:1;display:flex;align-items:center;}
 .v2.pg-agent .sa-ben .x-checks li::before{top:50%!important;}
 .v2.pg-agent .sa-ben .x-col.hl .x-ico{color:var(--x-or)!important;}
+.v2.pg-agent .sa-ben .x-checks li{flex:0 0 auto!important;display:block!important;}
+.v2.pg-agent .sa-ben .x-checks li::before{top:21px!important;}
