@@ -368,3 +368,19 @@
 .v2 main p{text-wrap:pretty;}
 .v2 .x-display br,.v2 .x-h2 br,.v2 .x-cta h2 br{display:none;}
 .v2 .x-display br + *,.v2 .x-display br + em{margin-left:.26em;}
+
+/* ===== Round 6: no sub-bar under the header; centred section titles everywhere ===== */
+.v2 .x-sub{display:none!important;}
+.v2 [id]{scroll-margin-top:96px;}
+.v2 main .x-head,.v2 main .x-head.split,.v2 main .x-head.center{display:block!important;text-align:center;max-width:880px;margin-left:auto;margin-right:auto;}
+.v2 main .x-head > div{display:block;}
+.v2 main .x-head .x-h2{margin-left:auto;margin-right:auto;}
+.v2 main .x-head .x-lede{max-width:720px;margin-left:auto!important;margin-right:auto!important;text-align:center;}
+.v2 main .x-head .x-lede + .x-lede{margin-top:14px!important;}
+.v2 main .x-head .x-h2 + div,.v2 main .x-head > div + div{margin-top:24px;}
+.v2 main .x-head .x-actions,.v2 main .x-head .cs-more-cta{justify-content:center;justify-self:center;margin-left:auto;margin-right:auto;}
+.v2 main .x-head .x-eye{margin-left:auto;margin-right:auto;}
+.v2 main .pp-rel-head{text-align:center;}
+/* the four Technology overview sections: image becomes a full-width banner under the title */
+.v2 main .t-ov{display:block!important;}
+.v2 main .t-ov > .x-img{aspect-ratio:21/8;width:100%;}
