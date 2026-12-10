@@ -486,3 +486,6 @@
 .v2 main .x-case .x-dots li::before{top:15px;}
 .v2 main .x-case-foot{padding-top:14px;}
 .v2 main .x-case-foot .x-link{padding:12px 18px;font-size:14.5px;}
+/* a section title that follows other content in the same section gets the standard section gap above it */
+.v2 main .x-wrap > :not(.x-head) + .x-head{margin-top:88px;}
+@media (max-width:900px){ .v2 main .x-wrap > :not(.x-head) + .x-head{margin-top:64px;} }

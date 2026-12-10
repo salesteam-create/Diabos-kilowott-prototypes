@@ -86,3 +86,8 @@
   .pg-cms .cm-ask{padding:24px 22px;}
   .pg-cms .cm-ask p{font-size:16.5px;}
 }
+/* Savings & Benefits: standard spacing, smaller landscape image beside the list */
+.v2.pg-cms .cm-save{margin-top:0!important;align-items:center;gap:56px;grid-template-columns:.9fr 1.1fr;}
+.v2.pg-cms .cm-save .x-img.tall{aspect-ratio:4/3!important;min-height:0!important;}
+.v2.pg-cms .cm-deliv{margin-top:0;}
+@media(max-width:1100px){.v2.pg-cms .cm-save{grid-template-columns:1fr;gap:32px;}}
