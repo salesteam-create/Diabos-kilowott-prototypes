@@ -377,3 +377,4 @@
 .v2:is(.pg-insights,.pg-case-large,.pg-case-medium,.pg-case-small) .ins-rings .x-ring .fg{stroke:var(--x-or)!important;}
 .v2:is(.pg-insights,.pg-case-large,.pg-case-medium,.pg-case-small) .ins-stack i.s2{background:var(--x-or)!important;}
 .v2:is(.pg-insights,.pg-case-large,.pg-case-medium,.pg-case-small) .ins-stack-key span.s2::before{background:var(--x-or)!important;}
+.v2 main .x-cta p.ins-cta-sub{max-width:900px!important;}
