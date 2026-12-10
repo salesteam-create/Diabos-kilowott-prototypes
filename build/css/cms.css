@@ -121,3 +121,8 @@
 @media(max-width:640px){.v2.pg-cms .cm-ask{padding:28px 22px!important;} .v2.pg-cms .cm-ask p{font-size:17.5px!important;}}
 .v2.pg-cms .cm-ask .cm-lbl{font-size:19px!important;font-weight:600!important;letter-spacing:-.005em!important;margin-bottom:12px;}
 .v2.pg-cms .cm-ask{background:linear-gradient(180deg,var(--x-tint) 0%,var(--x-tint-2) 100%)!important;border-color:var(--x-tint-line)!important;}
+/* Questions To Ask: dark navy callout, light text, orange title */
+.v2.pg-cms .cm-ask{background:var(--x-hero)!important;border-color:var(--x-hero)!important;position:relative;overflow:hidden;isolation:isolate;}
+.v2.pg-cms .cm-ask::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--x-ocean) center/cover;opacity:.18;}
+.v2.pg-cms .cm-ask p{color:#fff!important;}
+.v2.pg-cms .cm-ask .cm-lbl{color:var(--x-or)!important;}
