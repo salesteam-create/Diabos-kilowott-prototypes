@@ -430,3 +430,8 @@
 /* centred intros: one wider block */
 .v2 main :is(.x-head .x-lede,.x-cta p,.ab-vision .x-lede){max-width:720px!important;}
 .v2 main :is(.x-eye,.x-pill){margin-bottom:12px!important;} .v2 main .x-hero :is(.x-eye,.x-pill){margin-bottom:16px!important;}
+/* title-to-text gap: a little more air (applies everywhere) */
+.v2 main :is(h1,h2) + :is(p,.x-lede){margin-top:14px!important;}
+.v2 main .x-head .x-h2 + div,.v2 main .x-head > div + div,.v2 main .x-head .x-h2 + .x-lede{margin-top:14px!important;}
+.v2 .x-hero .x-lede,.v2.pg-about .ab-hero-foot,.v2.pg-about .ab-vision .x-lede{margin-top:14px!important;}
+.v2 main .x-cta h2 + p,.v2 main .x-cta p{margin-top:14px!important;}
