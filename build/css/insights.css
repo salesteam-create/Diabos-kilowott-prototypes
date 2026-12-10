@@ -408,3 +408,4 @@
 .v2.pg-industry .ind-track .ind-q p{flex:1 1 auto!important;}
 @media(max-width:640px){.v2.pg-industry .ind-track .ind-q{flex-basis:300px!important;width:300px!important;}}
 .v2.pg-industry .ind-track{animation-duration:200s!important;}
+.v2.pg-industry main .ind-say p.ind-lead{font-weight:400!important;color:var(--x-text)!important;}
