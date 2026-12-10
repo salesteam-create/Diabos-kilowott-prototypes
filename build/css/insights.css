@@ -378,3 +378,11 @@
 .v2:is(.pg-insights,.pg-case-large,.pg-case-medium,.pg-case-small) .ins-stack i.s2{background:var(--x-or)!important;}
 .v2:is(.pg-insights,.pg-case-large,.pg-case-medium,.pg-case-small) .ins-stack-key span.s2::before{background:var(--x-or)!important;}
 .v2 main .x-cta p.ins-cta-sub{max-width:900px!important;}
+/* Testimonials: one card each, uniform body size */
+.v2.pg-industry .ind-feats{border-top:0!important;display:flex;flex-direction:column;gap:22px;}
+.v2.pg-industry .ind-feat{border:1px solid var(--x-tint-line)!important;border-radius:18px;background:linear-gradient(180deg,var(--x-tint) 0%,var(--x-tint-2) 100%);padding:44px 48px!important;gap:56px!important;grid-template-columns:260px 1fr!important;}
+.v2.pg-industry .ind-mark{color:var(--x-or)!important;}
+.v2.pg-industry main .ind-say p.ind-lead{font-size:17px!important;line-height:1.75!important;font-weight:500!important;color:var(--x-ink)!important;letter-spacing:0!important;}
+.v2.pg-industry main .ind-say p.ind-pull{font-size:17px!important;background:#fff!important;}
+@media(max-width:1100px){.v2.pg-industry .ind-feat{grid-template-columns:1fr!important;gap:24px!important;}}
+@media(max-width:640px){.v2.pg-industry .ind-feat{padding:28px 22px!important;}}
