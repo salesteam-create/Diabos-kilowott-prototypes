@@ -90,3 +90,8 @@
 .v2.pg-compliance .co-bar i:nth-child(3){background:#e7984d;}
 .v2.pg-compliance .co-bar i:nth-child(4){background:#E08020;}
 .v2.pg-compliance .co-lf{font-style:italic;}
+.v2.pg-compliance .co-depth i.on{background:var(--x-or);}
+.v2.pg-compliance .co-bands > div::before{background:#f6d9bc;}
+.v2.pg-compliance .co-bands .b2::before{background:#efb57c;}
+.v2.pg-compliance .co-bands .b3::before{background:#e7984d;}
+.v2.pg-compliance .co-bands .b4::before{background:#E08020;}
