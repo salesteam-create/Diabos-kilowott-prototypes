@@ -183,3 +183,14 @@
   :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-sys .x-globe{order:2;max-width:300px;}
   :is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-spec .x-table th,:is(.pg-tech,.pg-system,.pg-integration,.pg-security) .t-spec .x-table td{padding:14px 14px;}
 }
+/* System capability cards: light blue tone, icons instead of numbers */
+.v2.pg-system .t-cap{background:linear-gradient(180deg,#eef5fc 0%,#e6f0fa 100%)!important;border-color:#d5e4f2!important;}
+.v2.pg-system .t-cap .x-ico{color:var(--x-or)!important;background:#fff!important;}
+.v2.pg-system .t-cap .t-cap-hd{margin-bottom:18px;}
+.v2.pg-system .t-cap .x-ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;box-shadow:0 1px 2px rgba(11,27,48,.06);}
+.v2.pg-system .t-cap .x-ico svg{width:20px;height:20px;}
+:is(.pg-tech,.pg-system,.pg-integration,.pg-security).v2 .t-rows i{color:var(--x-or)!important;}
+.v2.pg-system .t-cap .x-ico{display:flex!important;align-items:center!important;justify-content:center!important;padding:0!important;}
+.v2.pg-system .t-cap .x-ico svg{margin:0!important;position:static!important;}
+.v2.pg-system .t-cap .t-cap-hd{min-height:0!important;padding:0!important;height:auto!important;margin-bottom:20px!important;}
+.v2.pg-system .t-cap .t-cap-hd .x-ico{margin:0!important;}
