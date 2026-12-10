@@ -84,3 +84,8 @@
 .v2.pg-compliance .co-note .co-lbl{display:block;color:var(--x-or)!important;font-size:19px!important;font-weight:600!important;margin-bottom:12px;letter-spacing:0;text-transform:none;}
 .v2.pg-compliance .co-note p{max-width:780px;margin:0 auto;color:#fff!important;font-size:21px!important;line-height:1.5!important;font-weight:500!important;text-wrap:balance;}
 @media(max-width:640px){.v2.pg-compliance .co-note{padding:28px 22px!important;} .v2.pg-compliance .co-note p{font-size:17.5px!important;}}
+/* Risk scale bar in the accent, light to full */
+.v2.pg-compliance .co-bar i:nth-child(1){background:#f6d9bc;}
+.v2.pg-compliance .co-bar i:nth-child(2){background:#efb57c;}
+.v2.pg-compliance .co-bar i:nth-child(3){background:#e7984d;}
+.v2.pg-compliance .co-bar i:nth-child(4){background:#E08020;}
