@@ -160,3 +160,10 @@
 .v2.pg-agent #agent-preview .sa-ac > span{font-size:12.5px!important;font-weight:600;color:#3b4652!important;}
 .v2.pg-agent #agent-preview .sa-ac em{font-style:normal;font-size:11.5px!important;font-weight:600;color:#E08020!important;margin-top:4px;}
 @media(max-width:900px){.v2.pg-agent #agent-preview .sa-da,.v2.pg-agent #agent-preview .sa-act{grid-template-columns:repeat(2,1fr);}}
+/* Benefits: both cards share the same header height and list rhythm */
+.v2.pg-agent .sa-ben > .x-col{display:flex;flex-direction:column;}
+.v2.pg-agent .sa-ben .sa-ben-h{min-height:116px;display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:12px;}
+.v2.pg-agent .sa-ben .x-checks{flex:1;display:flex;flex-direction:column;justify-content:space-between;}
+.v2.pg-agent .sa-ben .x-checks li{flex:1;display:flex;align-items:center;}
+.v2.pg-agent .sa-ben .x-checks li::before{top:50%!important;}
+.v2.pg-agent .sa-ben .x-col.hl .x-ico{color:var(--x-or)!important;}
