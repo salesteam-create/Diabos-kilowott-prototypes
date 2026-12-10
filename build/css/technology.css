@@ -228,3 +228,17 @@
 .v2.pg-integration .t-sys-globe{max-width:440px!important;margin:24px auto 0!important;}
 @media(max-width:640px){.v2.pg-integration .t-sys-globe{max-width:300px!important;}}
 :is(.pg-tech,.pg-system,.pg-integration,.pg-security).v2 table th{font-size:16px!important;letter-spacing:0!important;text-transform:none!important;}
+/* Systems: dark section, cropped globe rising from the bottom */
+.v2.pg-integration .t-sys-dark{background:#0a1626!important;padding:80px 0 0!important;overflow:hidden;}
+.v2.pg-integration .t-sys-dark .x-h2{color:#fff!important;}
+.v2.pg-integration .t-sys-dark .x-eye{background:rgba(255,255,255,.1)!important;color:#fff!important;}
+.v2.pg-integration .t-sys-dark .t-pills{position:relative;z-index:2;}
+.v2.pg-integration .t-sys-dark .t-pills li{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16);color:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);}
+.v2.pg-integration .t-sys-dark .t-pills li:hover{border-color:var(--x-or);color:#fff;background:rgba(224,128,32,.18);}
+.v2.pg-integration .t-gvid{position:relative;height:360px;margin-top:-10px;overflow:hidden;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 30%);mask-image:linear-gradient(to bottom,transparent 0%,#000 30%);}
+.v2.pg-integration .t-gvid video{position:absolute;left:50%;top:30px;width:720px;height:720px;margin-left:-360px;object-fit:cover;mix-blend-mode:screen;opacity:.95;
+  -webkit-mask-image:radial-gradient(closest-side,#000 72%,rgba(0,0,0,.5) 87%,transparent 100%);mask-image:radial-gradient(closest-side,#000 72%,rgba(0,0,0,.5) 87%,transparent 100%);}
+.v2.pg-integration .t-gvid::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#0a1626 0%,rgba(10,22,38,0) 25%,rgba(10,22,38,0) 75%,#0a1626 100%);}
+@media(max-width:640px){.v2.pg-integration .t-gvid{height:240px;} .v2.pg-integration .t-gvid video{width:440px;height:440px;margin-left:-220px;top:20px;}}
+.v2.pg-integration .t-sys-dark{background-image:none!important;} .v2.pg-integration .t-sys-dark::before,.v2.pg-integration .t-sys-dark::after,.v2.pg-integration .t-sys-dark .x-stars,.v2.pg-integration .t-sys-dark .x-mesh{display:none!important;}
