@@ -197,3 +197,9 @@
 @media(max-width:640px){.v2.pg-charter .cp-sla{padding:28px 22px!important;} .v2.pg-charter .cp-sla p{font-size:17.5px!important;}}
 .v2.pg-charter .cp-dark::after{display:none!important;}
 .v2.pg-charter .x-aud .x-ico{margin-bottom:16px;}
+/* Why Diabos quote: solid dark blue highlight */
+.v2.pg-charter .cp-why{background:var(--x-hero)!important;border-radius:18px;padding:56px 64px!important;max-width:none;}
+.v2.pg-charter .cp-why svg{color:var(--x-or)!important;opacity:1;}
+.v2.pg-charter .cp-why .x-eye{background:none!important;padding:0!important;color:var(--x-or)!important;font-size:19px!important;font-weight:600!important;}
+.v2.pg-charter .cp-why p{color:#fff!important;}
+@media(max-width:640px){.v2.pg-charter .cp-why{padding:36px 22px!important;}}
