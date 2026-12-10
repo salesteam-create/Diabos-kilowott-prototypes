@@ -126,3 +126,8 @@
 .v2.pg-cms .cm-ask::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--x-ocean) center/cover;opacity:.18;}
 .v2.pg-cms .cm-ask p{color:#fff!important;}
 .v2.pg-cms .cm-ask .cm-lbl{color:var(--x-or)!important;}
+/* 2% to 4% panel: dark navy, inverted text */
+.v2.pg-cms .cm-bank{background:var(--x-hero)!important;border-color:var(--x-hero)!important;position:relative;overflow:hidden;isolation:isolate;}
+.v2.pg-cms .cm-bank::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--x-ocean) center/cover;opacity:.18;}
+.v2.pg-cms .cm-bank b{color:#fff!important;}
+.v2.pg-cms .cm-bank span{color:#c4d3e0!important;}
