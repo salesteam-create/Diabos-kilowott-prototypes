@@ -69,3 +69,9 @@
 .v2.pg-pia .x-aud .x-ico{margin-bottom:16px;}
 .v2.pg-pia .pi-lbl{display:flex!important;align-items:center;gap:10px;font-size:19px!important;font-weight:500!important;color:var(--x-ink)!important;letter-spacing:-.005em!important;margin-bottom:10px;}
 .v2.pg-pia .pi-lbl .pi-lbl-ic{width:24px;height:24px;color:var(--x-or);flex-shrink:0;}
+/* Expected Value: highlighted like the Cash Management callout */
+.v2.pg-pia .pi-val{background:var(--x-hero)!important;border-color:var(--x-hero)!important;position:relative;overflow:hidden;isolation:isolate;padding:40px 48px!important;text-align:center;border-radius:18px;}
+.v2.pg-pia .pi-val::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--x-ocean) center/cover;opacity:.18;}
+.v2.pg-pia .pi-val .pi-lbl{justify-content:center;color:var(--x-or)!important;font-size:19px!important;font-weight:600!important;margin-bottom:12px;}
+.v2.pg-pia .pi-val p{max-width:780px;margin:0 auto;color:#fff!important;font-size:21px!important;line-height:1.5!important;font-weight:500!important;text-wrap:balance;}
+@media(max-width:640px){.v2.pg-pia .pi-val{padding:28px 22px!important;} .v2.pg-pia .pi-val p{font-size:17.5px!important;}}
