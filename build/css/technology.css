@@ -195,3 +195,10 @@
 .v2.pg-system .t-cap .t-cap-hd{min-height:0!important;padding:0!important;height:auto!important;margin-bottom:20px!important;}
 .v2.pg-system .t-cap .t-cap-hd .x-ico{margin:0!important;}
 .v2.pg-system .t-block.t-mid{align-items:center!important;}
+/* Integration systems: centred pill row (per reference) */
+.v2.pg-integration .t-sys{padding:72px 0!important;}
+.v2.pg-integration .t-sys .x-head{margin-bottom:28px!important;}
+.v2.pg-integration .t-pills{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;max-width:1100px;margin:0 auto;padding:0;list-style:none;}
+.v2.pg-integration .t-pills li{padding:12px 22px;border:1px solid var(--x-tint-line);border-radius:999px;background:#fff;font-size:15px;font-weight:600;color:var(--x-ink);transition:border-color .25s,color .25s,transform .25s;}
+.v2.pg-integration .t-pills li:hover{border-color:var(--x-or);color:var(--x-or);transform:translateY(-2px);}
+.v2.pg-integration .t-pills{max-width:1240px;gap:10px;} .v2.pg-integration .t-pills li{padding:12px 20px;}
