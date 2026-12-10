@@ -242,3 +242,9 @@
 .v2.pg-integration .t-gvid::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#0a1626 0%,rgba(10,22,38,0) 25%,rgba(10,22,38,0) 75%,#0a1626 100%);}
 @media(max-width:640px){.v2.pg-integration .t-gvid{height:240px;} .v2.pg-integration .t-gvid video{width:440px;height:440px;margin-left:-220px;top:20px;}}
 .v2.pg-integration .t-sys-dark{background-image:none!important;} .v2.pg-integration .t-sys-dark::before,.v2.pg-integration .t-sys-dark::after,.v2.pg-integration .t-sys-dark .x-stars,.v2.pg-integration .t-sys-dark .x-mesh{display:none!important;}
+/* Security: five capability cards in one row */
+.v2.pg-security .t-caps.n5{display:grid!important;grid-template-columns:repeat(5,1fr)!important;gap:16px!important;}
+.v2.pg-security .t-caps.n5 .t-cap{grid-column:auto!important;padding:26px 22px!important;}
+.v2.pg-security .t-caps.n5 .t-cap p{font-size:15px;}
+@media(max-width:1100px){.v2.pg-security .t-caps.n5{grid-template-columns:repeat(3,1fr)!important;}}
+@media(max-width:640px){.v2.pg-security .t-caps.n5{grid-template-columns:1fr!important;}}
