@@ -442,3 +442,21 @@
 /* steps footnote: plain bold blue text, no pill */
 .v2 main .x-steps-foot span{background:none!important;border:0!important;padding:0!important;border-radius:0;font-weight:600;color:var(--x-blue);font-size:16px;}
 .v2 main .x-steps-foot span svg{display:none;}
+
+/* ===== case cards: clearer hierarchy ===== */
+.v2 main .x-case-body{padding:28px 28px 28px;}
+.v2 main .x-case-body h3{font-size:22px;font-weight:500;line-height:1.3;margin-bottom:8px;}
+.v2 main .x-case-body > p{font-size:15.5px;line-height:1.6;}
+.v2 main .x-kv{display:grid;grid-template-columns:1fr 1fr;gap:12px;border:0!important;margin:22px 0 20px;}
+.v2 main .x-kv > div,.v2 main .x-kv > div + div{padding:14px 16px!important;border:0!important;border-radius:12px;background:linear-gradient(180deg,var(--x-tint),var(--x-tint-2));border:1px solid var(--x-tint-line)!important;}
+.v2 main .x-kv span{font-size:13px!important;font-weight:600;color:var(--x-text)!important;letter-spacing:0!important;}
+.v2 main .x-kv b{font-size:24px!important;font-weight:500!important;color:var(--x-ink);margin-top:6px!important;letter-spacing:-.01em;}
+.v2 main .x-case h4{font-size:14px!important;font-weight:700!important;color:var(--x-blue)!important;letter-spacing:.01em!important;margin:0 0 6px!important;}
+.v2 main .x-case .x-dots li{font-size:16px;line-height:1.5;padding:10px 0 10px 22px;border-top:1px dashed var(--x-line-2);color:var(--x-text);}
+.v2 main .x-case .x-dots li:first-child{border-top:0;}
+.v2 main .x-case .x-dots li::before{top:20px;background:var(--x-blue);opacity:.8;}
+.v2 main .x-case .x-dots b{font-weight:700;color:var(--x-ink);}
+.v2 main .x-case-foot{padding-top:22px;}
+.v2 main .x-case-foot .x-link{display:flex;justify-content:space-between;align-items:center;width:100%;background:var(--x-deep);color:#fff!important;font-size:15px;font-weight:500;padding:15px 20px;border-radius:12px;transition:background .25s;}
+.v2 main .x-case:hover .x-case-foot .x-link{background:#163257;}
+.v2 main .x-case-foot .x-link svg{width:16px;height:16px;}
