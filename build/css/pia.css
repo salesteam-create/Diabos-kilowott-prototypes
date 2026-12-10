@@ -61,3 +61,7 @@
 }
 .pg-pia .x-prod .x-checks{margin-bottom:22px;}
 .pg-pia .x-prod .x-badge{margin-top:auto;}
+/* image + "What this is not" follow the same two-column grid as the cards above */
+.v2.pg-pia .pi-not{display:grid!important;grid-template-columns:1fr 1fr!important;gap:22px!important;margin-top:22px;align-items:stretch;}
+.v2.pg-pia .pi-not .x-img{min-height:0;height:100%;}
+@media(max-width:900px){.v2.pg-pia .pi-not{grid-template-columns:1fr!important;}}
