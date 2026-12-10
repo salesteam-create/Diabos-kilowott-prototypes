@@ -371,3 +371,9 @@
 :is(.pg-case-tanker,.pg-case-bulk,.pg-case-large,.pg-case-medium,.pg-case-small) .cs-more-sec .x-head.split{align-items:end;}
 :is(.pg-case-tanker,.pg-case-bulk,.pg-case-large,.pg-case-medium,.pg-case-small) .cs-more-cta{justify-self:end;}
 @media(max-width:1100px){:is(.pg-case-tanker,.pg-case-bulk,.pg-case-large,.pg-case-medium,.pg-case-small) .cs-more-cta{justify-self:start;}}
+/* Account comparison: accent on the leading values */
+.v2:is(.pg-insights,.pg-case-large,.pg-case-medium,.pg-case-small) .ins-vb.hl .ins-vt i{background:var(--x-or)!important;}
+.v2:is(.pg-insights,.pg-case-large,.pg-case-medium,.pg-case-small) .ins-vb.hl b{color:var(--x-or)!important;}
+.v2:is(.pg-insights,.pg-case-large,.pg-case-medium,.pg-case-small) .ins-rings .x-ring .fg{stroke:var(--x-or)!important;}
+.v2:is(.pg-insights,.pg-case-large,.pg-case-medium,.pg-case-small) .ins-stack i.s2{background:var(--x-or)!important;}
+.v2:is(.pg-insights,.pg-case-large,.pg-case-medium,.pg-case-small) .ins-stack-key span.s2::before{background:var(--x-or)!important;}
