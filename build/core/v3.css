@@ -460,3 +460,12 @@
 .v2 main .x-case-foot .x-link{display:flex;justify-content:space-between;align-items:center;width:100%;background:var(--x-deep);color:#fff!important;font-size:15px;font-weight:500;padding:15px 20px;border-radius:12px;transition:background .25s;}
 .v2 main .x-case:hover .x-case-foot .x-link{background:#163257;}
 .v2 main .x-case-foot .x-link svg{width:16px;height:16px;}
+
+/* ===== secondary accent #E08020: small details only ===== */
+:root{--x-or:#E08020;}
+.v2 main .x-card:has(> .x-num) > .x-num,.v2 main .x-num{color:var(--x-or)!important;}
+.v2 main .x-ico{color:var(--x-or)!important;}
+.v2 .x-rail a.on i{background:var(--x-or)!important;}
+.v2 main .x-dots li::before,.v2 main .x-case .x-dots li::before{background:var(--x-or)!important;opacity:1!important;}
+.v2 main .x-case-foot .x-link svg{color:var(--x-or);}
+.v2 main .x-step .x-stepno b{color:var(--x-or);}

@@ -448,7 +448,7 @@
   var nCard = page.querySelector('.cp-n'), sCard = page.querySelector('.cp-s');
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var W = 0, H = 0, dpr = 1, spin = 0, t0 = null, intro = 0, visible = false, raf = 0, hov = {n:0, s:0}, target = {n:0, s:0}, stacked = false;
-  var D = Math.PI / 180, SKY = [79,179,217], ORG = [232,135,30], INK = [11,27,48], LINE = [62,108,150];
+  var D = Math.PI / 180, SKY = [79,179,217], ORG = [224,128,32], INK = [11,27,48], LINE = [62,108,150];
   // surface dot mesh (Fibonacci sphere)
   var dots = [], N = 760, g = Math.PI * (3 - Math.sqrt(5));
   for (var i = 0; i < N; i++){ var y = 1 - (i / (N - 1)) * 2, r = Math.sqrt(1 - y * y), th = g * i; dots.push([Math.cos(th) * r, y, Math.sin(th) * r]); }

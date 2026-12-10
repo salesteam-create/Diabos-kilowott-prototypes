@@ -111,7 +111,7 @@
 .v2.pg-about .ab-hero-foot .x-hero-meta{justify-content:flex-start;margin-top:40px;padding-top:24px;border-top:1px solid var(--x-line);gap:56px;}
 /* Our Story: quote card + year tiles left, copy spread right, compact image */
 .v2.pg-about .ab-story{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start;}
-.v2.pg-about .ab-qcard{margin:0;background:var(--x-hero);border-radius:16px;padding:36px 36px 30px;position:relative;overflow:hidden;isolation:isolate;border-left:3px solid #e8871e;}
+.v2.pg-about .ab-qcard{margin:0;background:var(--x-hero);border-radius:16px;padding:36px 36px 30px;position:relative;overflow:hidden;isolation:isolate;border-left:3px solid #E08020;}
 .v2.pg-about .ab-qcard::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--x-ocean) center/cover;opacity:.18;}
 .v2.pg-about .ab-qcard p{color:#fff!important;font-size:20px;line-height:1.5;font-weight:400;letter-spacing:-.005em;}
 .v2.pg-about .ab-qcard figcaption{margin-top:22px;font-size:13px;color:#8cc6f0;}
