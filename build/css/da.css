@@ -6,3 +6,9 @@
 .v2.pg-da #da-how .x-checks li::before{top:18px;width:9px;}
 @media(max-width:1100px){.v2.pg-da #da-how .x-g2{grid-template-columns:1fr 1fr;}}
 @media(max-width:640px){.v2.pg-da #da-how .x-g2{grid-template-columns:1fr;} .v2.pg-da #da-how .x-pillar h3{min-height:0;}}
+/* "Only three moments": world map background */
+.v2.pg-da .x-sec:has(.x-steps){isolation:isolate;overflow:hidden;}
+.v2.pg-da .x-sec:has(.x-steps)::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:url("assets/world-map.webp") center 58%/min(1500px,118%) auto no-repeat;mix-blend-mode:multiply;opacity:.75;
+  -webkit-mask-image:radial-gradient(ellipse 75% 80% at 50% 55%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 75% 80% at 50% 55%,#000 55%,transparent 100%);}
+.v2.pg-da .x-sec:has(.x-steps)::before{opacity:.5;}
