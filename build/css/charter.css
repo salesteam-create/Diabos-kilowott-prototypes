@@ -163,3 +163,10 @@
   .v2.pg-charter .cp-or{max-width:320px;width:100%;margin:0 auto;}
 }
 .v2.pg-charter .cp-scope .x-ico{margin-bottom:16px;}
+/* Document cards: equal height, dry bulk list spreads to fill */
+.v2.pg-charter .cp-docs{align-items:stretch;}
+.v2.pg-charter .cp-doc{display:flex;flex-direction:column;}
+.v2.pg-charter .cp-doc-b{flex:1;display:flex;flex-direction:column;}
+.v2.pg-charter .cp-doc-b > ul:not(.cp-2col){flex:1;display:flex;flex-direction:column;}
+.v2.pg-charter .cp-doc-b > ul:not(.cp-2col) > li{flex:1 1 auto;display:flex;align-items:center;}
+.v2.pg-charter .cp-doc-b > ul:not(.cp-2col) > li::before{top:50%!important;}
