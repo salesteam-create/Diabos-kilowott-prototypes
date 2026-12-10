@@ -133,3 +133,9 @@
 .v2.pg-about .ab-role{min-height:0;padding:3px 18px 0;font-size:13px!important;font-weight:600;color:var(--x-blue)!important;letter-spacing:0!important;line-height:1.4;}
 .v2.pg-about .ab-person a{padding:8px 18px 0;font-size:13px;color:var(--x-text);}
 .v2.pg-about .ab-person a:hover{color:var(--x-blue);}
+/* Our People cards: number inline before the title, compact */
+.v2.pg-about .ab-people{gap:16px;}
+.v2.pg-about .ab-people .x-card{display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:baseline;padding:24px 26px 26px;}
+.v2.pg-about .ab-people .x-num{display:inline;margin:0;font-size:14px;font-weight:500;color:var(--x-blue);}
+.v2.pg-about .ab-people .x-card h3{margin:0;font-size:18px;line-height:1.35;}
+.v2.pg-about .ab-people .x-card p{grid-column:1/-1;margin-top:10px;font-size:14.5px;line-height:1.6;}
