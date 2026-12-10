@@ -269,3 +269,4 @@
 .v2.pg-toolkit .tw-pbtns{position:absolute;left:14px;right:14px;bottom:16px;display:grid;grid-template-columns:1fr 1fr;gap:8px;}
 .v2.pg-toolkit .tw-pbtns span{text-align:center;font-size:10px;color:#fff;border-radius:6px;padding:8px 0;background:#0b5aa6;}
 .v2.pg-toolkit .tw-pbtns span:last-child{background:#f0892b;}
+.v2.pg-toolkit .tw-lh span{font-weight:700!important;color:var(--x-ink)!important;}
