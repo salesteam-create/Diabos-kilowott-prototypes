@@ -384,3 +384,13 @@
 /* the four Technology overview sections: image becomes a full-width banner under the title */
 .v2 main .t-ov{display:block!important;}
 .v2 main .t-ov > .x-img{aspect-ratio:21/8;width:100%;}
+
+/* ===== Round 7: tinted cards on white sections (balance against the white page) ===== */
+:root{--x-tint:#f3f6f9;--x-tint-2:#eef2f6;--x-tint-line:#e2e8ee;}
+.v2 main .x-sec:not(.x-paper):not(.x-dark) :is(.x-card,.x-col:not(.hl),.x-rows,.x-steps,.x-tl > div,.x-faq-foot,.cs-more){
+  background:linear-gradient(180deg,var(--x-tint) 0%,var(--x-tint-2) 100%);border-color:var(--x-tint-line);}
+.v2 main .x-sec:not(.x-paper):not(.x-dark) .x-card:hover{border-color:#cbd5df;}
+.v2 main .x-sec:not(.x-paper):not(.x-dark) .x-row:hover{background:rgba(255,255,255,.6);}
+.v2 main .x-sec:not(.x-paper):not(.x-dark) .x-step{border-left-color:var(--x-tint-line);}
+.v2 main .x-sec:not(.x-paper):not(.x-dark) .x-checks li{border-top-color:#e1e7ed;}
+.v2 main .x-sec:not(.x-paper):not(.x-dark) .x-step .x-stepno b{background:#fff;}
