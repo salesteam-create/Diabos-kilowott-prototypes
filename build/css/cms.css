@@ -99,3 +99,9 @@
 .v2.pg-cms #cms-solution .x-checks li::before{top:18px;width:9px;}
 @media(max-width:1100px){.v2.pg-cms #cms-solution .x-g2{grid-template-columns:1fr 1fr;}}
 @media(max-width:640px){.v2.pg-cms #cms-solution .x-g2{grid-template-columns:1fr;} .v2.pg-cms #cms-solution .x-card h3{min-height:0;}}
+/* payment flow: steps spread to fill the panel height */
+.v2.pg-cms .cm-pay{display:flex;flex-direction:column;}
+.v2.pg-cms .cm-pf{flex:1;display:flex;flex-direction:column;justify-content:space-between;margin:14px 0 0;}
+.v2.pg-cms .cm-gap{padding:4px 0 4px 43px;}
+.v2.pg-cms .cm-note{margin-top:22px!important;}
+.v2.pg-cms .cm-step.done i{color:#fff!important;}
