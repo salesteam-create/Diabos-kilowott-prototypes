@@ -105,3 +105,7 @@
 .v2.pg-about .ab-gvid{height:270px;}
 .v2.pg-about .ab-gvid video{top:14px;width:380px;height:380px;margin-left:-190px;}
 .v2.pg-about .ab-gvid .g1{top:40%;} .v2.pg-about .ab-gvid .g2{top:30%;} .v2.pg-about .ab-gvid .g3{bottom:18px;}
+/* hero: lede sits close under the title, founding years below the lede */
+.v2.pg-about .ab-hero-foot{display:block;margin-top:24px;max-width:640px;}
+.v2.pg-about .ab-hero-foot .x-lede{margin:0;max-width:600px;}
+.v2.pg-about .ab-hero-foot .x-hero-meta{justify-content:flex-start;margin-top:40px;padding-top:24px;border-top:1px solid var(--x-line);gap:56px;}
