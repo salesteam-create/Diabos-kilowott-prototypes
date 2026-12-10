@@ -439,3 +439,6 @@
 .v2 main .x-head .x-h2 + div,.v2 main .x-head > div + div,.v2 main .x-head .x-h2 + .x-lede{margin-top:20px!important;}
 .v2 .x-hero .x-lede,.v2.pg-about .ab-hero-foot,.v2.pg-about .ab-vision .x-lede{margin-top:20px!important;}
 .v2 main .x-cta h2 + p,.v2 main .x-cta p{margin-top:20px!important;}
+/* steps footnote: plain bold blue text, no pill */
+.v2 main .x-steps-foot span{background:none!important;border:0!important;padding:0!important;border-radius:0;font-weight:600;color:var(--x-blue);font-size:16px;}
+.v2 main .x-steps-foot span svg{display:none;}
