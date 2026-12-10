@@ -140,3 +140,7 @@
 .v2.pg-about .ab-people .x-card h3{margin:0;font-size:18px;line-height:1.35;}
 .v2.pg-about .ab-people .x-card p{grid-column:1/-1;margin-top:10px;font-size:14.5px;line-height:1.6;}
 .v2.pg-about .ab-people .x-card{align-content:start;}
+/* vision: wider statement and copy */
+.v2.pg-about .ab-vision{max-width:1080px!important;}
+.v2.pg-about .ab-vision .ab-statement{max-width:1040px;margin:0 auto;}
+.v2.pg-about .ab-vision .x-lede{max-width:900px!important;}
