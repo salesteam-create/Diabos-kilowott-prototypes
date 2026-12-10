@@ -273,3 +273,8 @@
 .v2.pg-toolkit .tk-side{display:flex!important;flex-direction:column;} .v2.pg-toolkit .tk-side > .tk-chat,.v2.pg-toolkit .tk-side > .tk-img{order:2;}
 .v2.pg-toolkit .tk-main h5,.v2.pg-toolkit .tk-u p b{color:var(--x-ink)!important;font-weight:600!important;}
 .v2.pg-toolkit .tk-ask-h{color:var(--x-ink)!important;font-weight:600!important;}
+/* Who uses it / Expected value: solid dark blue cards */
+.v2.pg-toolkit .tk-u{background:var(--x-hero)!important;border-color:var(--x-hero)!important;}
+.v2.pg-toolkit .tk-u p{color:#d3dde7!important;}
+.v2.pg-toolkit .tk-u p b{color:#fff!important;}
+.v2.pg-toolkit .tk-u .x-ico{color:var(--x-or)!important;background:rgba(255,255,255,.06)!important;}
