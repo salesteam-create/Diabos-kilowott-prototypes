@@ -272,3 +272,4 @@
 .v2.pg-toolkit .tw-lh span{font-weight:700!important;color:var(--x-ink)!important;}
 .v2.pg-toolkit .tk-side{display:flex!important;flex-direction:column;} .v2.pg-toolkit .tk-side > .tk-chat,.v2.pg-toolkit .tk-side > .tk-img{order:2;}
 .v2.pg-toolkit .tk-main h5,.v2.pg-toolkit .tk-u p b{color:var(--x-ink)!important;font-weight:600!important;}
+.v2.pg-toolkit .tk-ask-h{color:var(--x-ink)!important;font-weight:600!important;}
