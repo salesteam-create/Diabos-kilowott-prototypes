@@ -509,3 +509,6 @@
 /* FAQ toggles in the accent */
 .v2 main .x-faq summary i{color:var(--x-or);border-color:rgba(224,128,32,.45);}
 .v2 main .x-faq details[open] summary i{background:var(--x-or)!important;border-color:var(--x-or)!important;color:#fff;}
+/* step number: always visible; hover fills the circle in the accent */
+.v2 main .x-step .x-stepno b{color:var(--x-or)!important;background:#fff!important;}
+.v2 main .x-step:hover .x-stepno b{background:var(--x-or)!important;border-color:var(--x-or)!important;color:#fff!important;}
